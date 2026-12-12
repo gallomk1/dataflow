@@ -1,8 +1,8 @@
 {
- "version": "0.10.103",
- "archivo": "app-0.10.103.asar",
- "sha256": "e0804bd3b0fe53d17ff7317cdf8d2f78195bae36370420063f16b51e63e5f304",
- "size": 20162074,
- "notas": "Al sincronizar con la página online se recarga la pantalla para mostrar los datos nuevos; el registro muestra cuántas filas baja de cada dato.",
+ "version": "0.10.104",
+ "archivo": "app-0.10.104.asar",
+ "sha256": "a99908ac8f64a963f11c496f6e022a7be0bee648aa117d5adf1d6be633d7cd21",
+ "size": 20176279,
+ "notas": "Nuevo: Robot → Clientes → eOrder (reconocimiento de datos). Solo lectura.",
  "fecha": "2026-12-12"
 }

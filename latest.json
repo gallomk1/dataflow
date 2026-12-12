@@ -1,8 +1,8 @@
 {
- "version": "0.10.109",
- "archivo": "app-0.10.109.asar",
- "sha256": "e6c5ae50ba6a814fb21a7123fd286de437e48a1a59a65cddd7eb668f80cde90c",
+ "version": "0.10.110",
+ "archivo": "app-0.10.110.asar",
+ "sha256": "528559184d5035d6f221e6bfcdef198dbb6ae0fe35c4a70b72828c2e05dd96b0",
  "size": 20204814,
- "notas": "Clientes → base de datos arreglado + modo automático con tope diario.",
+ "notas": "Clientes → base: búsqueda más rápida (2-4 s por cliente).",
  "fecha": "2026-12-12"
 }

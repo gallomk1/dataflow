@@ -1,8 +1,8 @@
 {
- "version": "0.10.114",
- "archivo": "app-0.10.114.asar",
- "sha256": "8e80e3c65144c7984c26410fd87a932e12591a2707b18138bd90617a870a24fc",
- "size": 20165769,
- "notas": "Se quitaron los robots de clientes.",
+ "version": "0.10.115",
+ "archivo": "app-0.10.115.asar",
+ "sha256": "076e143acb568df119b5fc8a3d6cff5e274c0ee9d1bb6409e29eefa9954f47bd",
+ "size": 20168022,
+ "notas": "Ruteo: prioridad al jefe que se arma; sin inspecciones aisladas si hay otras cerca.",
  "fecha": "2026-12-12"
 }

@@ -1,8 +1,8 @@
 {
- "version": "0.10.111",
- "archivo": "app-0.10.111.asar",
- "sha256": "8180585cbd36d04d169917d09b6a9c10fa1033935dac485562c09ee0ffbd0c66",
- "size": 20207398,
- "notas": "Clientes: usa el TdC más reciente + sumar listado propio a la cola.",
+ "version": "0.10.112",
+ "archivo": "app-0.10.112.asar",
+ "sha256": "ae5f6834fb3e106fe0037f19a517a3ade84e29a605af390b5c9a58d138cc21e7",
+ "size": 20220100,
+ "notas": "Clientes: armado automático del listado nuevo desde eOrder (Exportar a xls por mes, desde 2023).",
  "fecha": "2026-12-12"
 }

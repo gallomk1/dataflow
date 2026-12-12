@@ -1,8 +1,8 @@
 {
- "version": "0.10.100",
- "archivo": "app-0.10.100.asar",
- "sha256": "c84057a2f704b1e4c83770f9ae5b12a307d0043b9e7e821782d5777b911df5c5",
- "size": 20073656,
- "notas": "Ruteo desde el celular: la app puede pedir rutear (centro, fecha, cantidad por jefe, afuera). Solo Windows.",
+ "version": "0.10.101",
+ "archivo": "app-0.10.101.asar",
+ "sha256": "68ec40ec79c5149f2f14c2d5048a2f0cdc7751598dd5cb6d9090ba30a2e28a65",
+ "size": 20160476,
+ "notas": "Nuevo sector Lotes (solo administrador): visitas por cliente y por centro operativo. Página V3.88.",
  "fecha": "2026-12-12"
 }

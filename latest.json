@@ -1,8 +1,8 @@
 {
- "version": "0.10.108",
- "archivo": "app-0.10.108.asar",
- "sha256": "18684766a5a0033aae03d02824be66b33cb8bcb7ee6e4285c47f2e9de4741efe",
- "size": 20200577,
- "notas": "El botón ↻ se pone verde solo al haber actualización (sin cartel).",
+ "version": "0.10.109",
+ "archivo": "app-0.10.109.asar",
+ "sha256": "e6c5ae50ba6a814fb21a7123fd286de437e48a1a59a65cddd7eb668f80cde90c",
+ "size": 20204814,
+ "notas": "Clientes → base de datos arreglado + modo automático con tope diario.",
  "fecha": "2026-12-12"
 }

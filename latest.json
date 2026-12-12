@@ -1,8 +1,8 @@
 {
- "version": "0.10.95",
- "archivo": "app-0.10.95.asar",
- "sha256": "50cba13244403cc7e8bd7d6e6b7413b973c63bf21857dc940fea0dc7c7327e81",
+ "version": "0.10.96",
+ "archivo": "app-0.10.96.asar",
+ "sha256": "ebe2ab646311103c6f0011c56b2b8802a626293b62d68de8c9e2059ca5f97348",
  "size": 20065011,
- "notas": "Reinstalación más robusta (con registro). Sin cambios de funciones.",
+ "notas": "Prueba de actualización automática: se instaló sola.",
  "fecha": "2026-12-12"
 }

@@ -1,8 +1,8 @@
 {
- "version": "0.10.107",
- "archivo": "app-0.10.107.asar",
- "sha256": "984c8a6b547db6ef0509a23c89b3fc337299143e492c33ea05373cb060861572",
- "size": 20200527,
- "notas": "Clientes → base de datos: arreglo de la búsqueda (abre «Datos Usuario»).",
+ "version": "0.10.108",
+ "archivo": "app-0.10.108.asar",
+ "sha256": "18684766a5a0033aae03d02824be66b33cb8bcb7ee6e4285c47f2e9de4741efe",
+ "size": 20200577,
+ "notas": "El botón ↻ se pone verde solo al haber actualización (sin cartel).",
  "fecha": "2026-12-12"
 }

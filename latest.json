@@ -1,8 +1,8 @@
 {
- "version": "0.10.113",
- "archivo": "app-0.10.113.asar",
- "sha256": "3dd41961d3d3317d8bce97f340d5834943b11dbc975c8c3347df9947c30b16cd",
- "size": 20220101,
- "notas": "Búsqueda automática de clientes APAGADA por defecto.",
+ "version": "0.10.114",
+ "archivo": "app-0.10.114.asar",
+ "sha256": "8e80e3c65144c7984c26410fd87a932e12591a2707b18138bd90617a870a24fc",
+ "size": 20165769,
+ "notas": "Se quitaron los robots de clientes.",
  "fecha": "2026-12-12"
 }

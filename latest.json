@@ -1,8 +1,8 @@
 {
- "version": "0.10.120",
- "archivo": "app-0.10.120.asar",
- "sha256": "22429384ce3c2caafc0e0f8eb7a2b49a2837cc7e09ebb042996541c9850bed6d",
- "size": 20175673,
- "notas": "Sincronizar trae los Excel con ubicaciones al escritorio",
+ "version": "0.10.121",
+ "archivo": "app-0.10.121.asar",
+ "sha256": "92ec11dcc21663fd440f460f93d506b78ee87804ae27dee0c5a093f758f80f91",
+ "size": 20185253,
+ "notas": "Ruteo: franjas horarias segun encargados (manana/tarde)",
  "fecha": "2026-12-12"
 }

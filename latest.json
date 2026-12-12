@@ -1,8 +1,8 @@
 {
- "version": "0.10.117",
- "archivo": "app-0.10.117.asar",
- "sha256": "a28cebe84b7aee606c0d30a3bdd9259a64d19091552c6c5b4e90a990d1f5076b",
- "size": 20171126,
- "notas": "Ruteo: arrastre lee todos los lotes del mes anterior",
+ "version": "0.10.118",
+ "archivo": "app-0.10.118.asar",
+ "sha256": "14e6f8d6074a2fcd670a7f04ed1221b80179e887b93ef892983727715fdd3719",
+ "size": 20172013,
+ "notas": "Ubicaciones del lote: se recupera solo del Processing Error de eOrder",
  "fecha": "2026-12-12"
 }

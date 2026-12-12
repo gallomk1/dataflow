@@ -1,8 +1,8 @@
 {
- "version": "0.10.110",
- "archivo": "app-0.10.110.asar",
- "sha256": "528559184d5035d6f221e6bfcdef198dbb6ae0fe35c4a70b72828c2e05dd96b0",
- "size": 20204814,
- "notas": "Clientes → base: búsqueda más rápida (2-4 s por cliente).",
+ "version": "0.10.111",
+ "archivo": "app-0.10.111.asar",
+ "sha256": "8180585cbd36d04d169917d09b6a9c10fa1033935dac485562c09ee0ffbd0c66",
+ "size": 20207398,
+ "notas": "Clientes: usa el TdC más reciente + sumar listado propio a la cola.",
  "fecha": "2026-12-12"
 }

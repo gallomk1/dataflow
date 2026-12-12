@@ -1,8 +1,8 @@
 {
- "version": "0.10.104",
- "archivo": "app-0.10.104.asar",
- "sha256": "a99908ac8f64a963f11c496f6e022a7be0bee648aa117d5adf1d6be633d7cd21",
- "size": 20176279,
- "notas": "Nuevo: Robot → Clientes → eOrder (reconocimiento de datos). Solo lectura.",
+ "version": "0.10.105",
+ "archivo": "app-0.10.105.asar",
+ "sha256": "2f69debfb51966d8a816128232416596174d9c8fae32e67a8472641baad578e3",
+ "size": 20195975,
+ "notas": "Nuevo: Robot → Clientes → base de datos (eOrder). Primera versión, probar con pocos clientes.",
  "fecha": "2026-12-12"
 }

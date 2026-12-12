@@ -1,0 +1,6 @@
+Options -Indexes
+<IfModule mod_headers.c>
+  <FilesMatch "latest\.json$">
+    Header set Cache-Control "no-store, no-cache, must-revalidate"
+  </FilesMatch>
+</IfModule>

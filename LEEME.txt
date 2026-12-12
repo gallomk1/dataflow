@@ -1,0 +1,2 @@
+Carpeta de actualizaciones automaticas de DataFlow Escritorio.
+Se despliega en public_html/updates (gallomk.net.ar/updates/). No editar a mano: la publica Claude con cada version.

@@ -1,8 +1,8 @@
 {
- "version": "0.10.99",
- "archivo": "app-0.10.99.asar",
- "sha256": "e35d8456aeba12afa7cecbf7aa4f741db27c151071ad3db27af2bea843ec915c",
- "size": 20069898,
- "notas": "Versión de prueba de la actualización automática. Sin cambios de funciones.",
+ "version": "0.10.100",
+ "archivo": "app-0.10.100.asar",
+ "sha256": "c84057a2f704b1e4c83770f9ae5b12a307d0043b9e7e821782d5777b911df5c5",
+ "size": 20073656,
+ "notas": "Ruteo desde el celular: la app puede pedir rutear (centro, fecha, cantidad por jefe, afuera). Solo Windows.",
  "fecha": "2026-12-12"
 }

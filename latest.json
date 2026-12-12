@@ -1,8 +1,8 @@
 {
- "version": "0.10.105",
- "archivo": "app-0.10.105.asar",
- "sha256": "2f69debfb51966d8a816128232416596174d9c8fae32e67a8472641baad578e3",
- "size": 20195975,
- "notas": "Nuevo: Robot → Clientes → base de datos (eOrder). Primera versión, probar con pocos clientes.",
+ "version": "0.10.106",
+ "archivo": "app-0.10.106.asar",
+ "sha256": "a0efa79a9e89cfa381a6bcee6b820575c989506b5cdd70cbc016640b689f0d37",
+ "size": 20199600,
+ "notas": "El botón ↻ se pone verde cuando hay actualización; tocarlo reinicia e instala.",
  "fecha": "2026-12-12"
 }

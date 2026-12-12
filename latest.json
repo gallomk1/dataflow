@@ -1,8 +1,8 @@
 {
- "version": "0.10.112",
- "archivo": "app-0.10.112.asar",
- "sha256": "ae5f6834fb3e106fe0037f19a517a3ade84e29a605af390b5c9a58d138cc21e7",
- "size": 20220100,
- "notas": "Clientes: armado automático del listado nuevo desde eOrder (Exportar a xls por mes, desde 2023).",
+ "version": "0.10.113",
+ "archivo": "app-0.10.113.asar",
+ "sha256": "3dd41961d3d3317d8bce97f340d5834943b11dbc975c8c3347df9947c30b16cd",
+ "size": 20220101,
+ "notas": "Búsqueda automática de clientes APAGADA por defecto.",
  "fecha": "2026-12-12"
 }

@@ -1,8 +1,8 @@
 {
- "version": "0.10.98",
- "archivo": "app-0.10.98.asar",
- "sha256": "04f346e39222a8191ff0fb3104c8c44a8764cc1c6e6af109fe958f2c160c538f",
+ "version": "0.10.99",
+ "archivo": "app-0.10.99.asar",
+ "sha256": "e35d8456aeba12afa7cecbf7aa4f741db27c151071ad3db27af2bea843ec915c",
  "size": 20069898,
- "notas": "Actualización automática sin PowerShell: se instala al abrir el programa. Sin cambios de funciones.",
+ "notas": "Versión de prueba de la actualización automática. Sin cambios de funciones.",
  "fecha": "2026-12-12"
 }

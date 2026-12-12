@@ -1,8 +1,8 @@
 {
- "version": "0.10.97",
- "archivo": "app-0.10.97.asar",
- "sha256": "a3ac6ae888cda6a83c46a5ae4c3e24b65f52daf9edcf18d2be08fcf92be0846a",
- "size": 20066003,
- "notas": "Descarga más robusta de las actualizaciones. Sin cambios de funciones.",
+ "version": "0.10.98",
+ "archivo": "app-0.10.98.asar",
+ "sha256": "04f346e39222a8191ff0fb3104c8c44a8764cc1c6e6af109fe958f2c160c538f",
+ "size": 20069898,
+ "notas": "Actualización automática sin PowerShell: se instala al abrir el programa. Sin cambios de funciones.",
  "fecha": "2026-12-12"
 }

@@ -1,8 +1,8 @@
 {
- "version": "0.10.96",
- "archivo": "app-0.10.96.asar",
- "sha256": "ebe2ab646311103c6f0011c56b2b8802a626293b62d68de8c9e2059ca5f97348",
- "size": 20065011,
- "notas": "Prueba de actualización automática: se instaló sola.",
+ "version": "0.10.97",
+ "archivo": "app-0.10.97.asar",
+ "sha256": "a3ac6ae888cda6a83c46a5ae4c3e24b65f52daf9edcf18d2be08fcf92be0846a",
+ "size": 20066003,
+ "notas": "Descarga más robusta de las actualizaciones. Sin cambios de funciones.",
  "fecha": "2026-12-12"
 }

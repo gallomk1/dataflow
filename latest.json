@@ -1,8 +1,8 @@
 {
- "version": "0.10.122",
- "archivo": "app-0.10.122.asar",
- "sha256": "2ef1ca0ea08ec4a62d0fbe18dbd34e77f10f4e246116b47047cc4610f3b0037f",
- "size": 20185872,
- "notas": "Franjas: despues del medio dia / a partir de / hasta",
+ "version": "0.10.123",
+ "archivo": "app-0.10.123.asar",
+ "sha256": "45070d9c44ac7e9ef222b8af6ba8cfd12f0f82c499a2610ea095269980f54a85",
+ "size": 20186202,
+ "notas": "Franjas: solo la ultima observacion (Reprogramar o Cierre Jornada)",
  "fecha": "2026-12-12"
 }

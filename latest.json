@@ -1,8 +1,8 @@
 {
- "version": "0.10.121",
- "archivo": "app-0.10.121.asar",
- "sha256": "92ec11dcc21663fd440f460f93d506b78ee87804ae27dee0c5a093f758f80f91",
- "size": 20185253,
- "notas": "Ruteo: franjas horarias segun encargados (manana/tarde)",
+ "version": "0.10.122",
+ "archivo": "app-0.10.122.asar",
+ "sha256": "2ef1ca0ea08ec4a62d0fbe18dbd34e77f10f4e246116b47047cc4610f3b0037f",
+ "size": 20185872,
+ "notas": "Franjas: despues del medio dia / a partir de / hasta",
  "fecha": "2026-12-12"
 }

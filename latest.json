@@ -1,8 +1,8 @@
 {
- "version": "0.10.101",
- "archivo": "app-0.10.101.asar",
- "sha256": "68ec40ec79c5149f2f14c2d5048a2f0cdc7751598dd5cb6d9090ba30a2e28a65",
- "size": 20160476,
- "notas": "Nuevo sector Lotes (solo administrador): visitas por cliente y por centro operativo. Página V3.88.",
+ "version": "0.10.102",
+ "archivo": "app-0.10.102.asar",
+ "sha256": "19354d419d58bbbb92efd66001cd61a653656cbeae3fa8cd2cf98feabda5bd3a",
+ "size": 20161855,
+ "notas": "Corrección: Lote Especial en blanco. Página V3.89.",
  "fecha": "2026-12-12"
 }

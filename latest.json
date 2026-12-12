@@ -1,8 +1,8 @@
 {
- "version": "0.10.118",
- "archivo": "app-0.10.118.asar",
- "sha256": "14e6f8d6074a2fcd670a7f04ed1221b80179e887b93ef892983727715fdd3719",
- "size": 20172013,
- "notas": "Ubicaciones del lote: se recupera solo del Processing Error de eOrder",
+ "version": "0.10.119",
+ "archivo": "app-0.10.119.asar",
+ "sha256": "7138a963cd8ce20db8258edddf45a53874062001f134185c4a9f7782ecb4d5cc",
+ "size": 20175109,
+ "notas": "Ubicaciones: todos los lotes juntos en un Excel",
  "fecha": "2026-12-12"
 }

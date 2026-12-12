@@ -1,8 +1,8 @@
 {
- "version": "0.10.102",
- "archivo": "app-0.10.102.asar",
- "sha256": "19354d419d58bbbb92efd66001cd61a653656cbeae3fa8cd2cf98feabda5bd3a",
- "size": 20161855,
- "notas": "Corrección: Lote Especial en blanco. Página V3.89.",
+ "version": "0.10.103",
+ "archivo": "app-0.10.103.asar",
+ "sha256": "e0804bd3b0fe53d17ff7317cdf8d2f78195bae36370420063f16b51e63e5f304",
+ "size": 20162074,
+ "notas": "Al sincronizar con la página online se recarga la pantalla para mostrar los datos nuevos; el registro muestra cuántas filas baja de cada dato.",
  "fecha": "2026-12-12"
 }

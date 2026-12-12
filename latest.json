@@ -1,8 +1,8 @@
 {
- "version": "0.10.116",
- "archivo": "app-0.10.116.asar",
- "sha256": "8e2948b4b74e49725e90c0a054f21cead163adab69e8a131244df4cb081faeae",
- "size": 20170731,
- "notas": "Ruteo: suma las inspecciones arrastradas del periodo anterior",
+ "version": "0.10.117",
+ "archivo": "app-0.10.117.asar",
+ "sha256": "a28cebe84b7aee606c0d30a3bdd9259a64d19091552c6c5b4e90a990d1f5076b",
+ "size": 20171126,
+ "notas": "Ruteo: arrastre lee todos los lotes del mes anterior",
  "fecha": "2026-12-12"
 }

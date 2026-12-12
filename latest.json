@@ -1,8 +1,8 @@
 {
- "version": "0.10.92",
- "archivo": "app-0.10.92.asar",
- "sha256": "8f89c07acc10e9a6bb91dadb3f3354d93f2aee6071fe8533d4eff4041f992a9e",
+ "version": "0.10.93",
+ "archivo": "app-0.10.93.asar",
+ "sha256": "be1b46df073404f1e265c661c07a75622a47e7d946028cc896ad4b343618724d",
  "size": 20063945,
- "notas": "Actualización automática del programa (esta es la última que se instala a mano).",
+ "notas": "Prueba de actualización automática: esta versión se instaló sola.",
  "fecha": "2026-12-12"
 }

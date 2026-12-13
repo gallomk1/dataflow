@@ -1,8 +1,8 @@
 {
- "version": "0.10.147",
- "archivo": "app-0.10.147.asar",
- "sha256": "1162389130282fd4142c0af88c34adddc6e776253b019eacf3c779e90e55ff63",
- "size": 20208056,
- "notas": "Pegado en bloque con control de Clipboard",
+ "version": "0.10.148",
+ "archivo": "app-0.10.148.asar",
+ "sha256": "8d1be9890bfdff7fb3cfc09514e17fbedbf218825246df52818a6f7a84370551",
+ "size": 20209199,
+ "notas": "Sin repetidos ni asignados a otro jefe",
  "fecha": "2026-12-13"
 }

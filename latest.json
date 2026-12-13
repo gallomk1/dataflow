@@ -1,8 +1,8 @@
 {
- "version": "0.10.131",
- "archivo": "app-0.10.131.asar",
- "sha256": "7358bcd9ba0a38f6b7e5a93d98e0f1b9f8dd7658f1191bdc8ecfc75800860975",
- "size": 20198923,
- "notas": "Ruteo: 20 adentro por jefe, el resto afuera",
+ "version": "0.10.132",
+ "archivo": "app-0.10.132.asar",
+ "sha256": "e5d2f78c214191886e9bde209d1d76e035521e24fb69d701a35a1e44c5724f78",
+ "size": 20197177,
+ "notas": "Ruteo: horarios de encargados siempre, sin franjas",
  "fecha": "2026-12-13"
 }

@@ -1,8 +1,8 @@
 {
- "version": "0.10.129",
- "archivo": "app-0.10.129.asar",
- "sha256": "f54f45749730438da6a71a1e8143aba0de9e4e7e0c9d04478da6c692ee760e3d",
- "size": 20199960,
- "notas": "Ruteo: sin avisos de tiempo, limite 14hs",
+ "version": "0.10.130",
+ "archivo": "app-0.10.130.asar",
+ "sha256": "1dfc1f39dbe2d8d70e7040af18f8bd3a714aa9e8bf67e1be341abb419ff73b87",
+ "size": 20198878,
+ "notas": "Ruteo: sin calculo de horas ni limites",
  "fecha": "2026-12-13"
 }

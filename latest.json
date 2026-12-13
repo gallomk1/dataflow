@@ -1,8 +1,8 @@
 {
- "version": "0.10.151",
- "archivo": "app-0.10.151.asar",
- "sha256": "52e079fb013ae4bbfc2a9d09b14993d03c7fc98de4ef16b787ed55c978163b9c",
- "size": 20211095,
- "notas": "Reemplazo de inspecciones no disponibles",
+ "version": "0.10.152",
+ "archivo": "app-0.10.152.asar",
+ "sha256": "17962d0bb2f55351d07730aed4a76a4bfcabaabcd7a11e3f6baee3bc1da0263e",
+ "size": 20211490,
+ "notas": "Cercania con todo el lote",
  "fecha": "2026-12-13"
 }

@@ -1,8 +1,8 @@
 {
- "version": "0.10.153",
- "archivo": "app-0.10.153.asar",
- "sha256": "c33b092d89d93ab54cb6d0ca47adf03a8a2b5071ed72dd79d348b01ff0b6c884",
- "size": 20211880,
- "notas": "Posiciones eOrder por nro inspeccion",
+ "version": "0.10.154",
+ "archivo": "app-0.10.154.asar",
+ "sha256": "c5afe549dcc13df7d334cec40a7f96dc6d01d10a72afa59b2258bbfdf8df9788",
+ "size": 20212420,
+ "notas": "Salto maximo completa el cupo",
  "fecha": "2026-12-13"
 }

@@ -1,8 +1,8 @@
 {
- "version": "0.10.160",
- "archivo": "app-0.10.160.asar",
- "sha256": "540e220a28383efc11a62fe63729aa7df97934d04fcc4e2a7a4d5caf39d07929",
- "size": 20217153,
- "notas": "Estilo Barrido por defecto",
+ "version": "0.10.161",
+ "archivo": "app-0.10.161.asar",
+ "sha256": "c688b189e68db4bf30ee11cca4999d0a9833b0831a93a3e2703633a518465cef",
+ "size": 20218264,
+ "notas": "Ruteo desde el celular con jefe puntual",
  "fecha": "2026-12-13"
 }

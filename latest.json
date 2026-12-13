@@ -1,8 +1,8 @@
 {
- "version": "0.10.137",
- "archivo": "app-0.10.137.asar",
- "sha256": "a48d7dc0b9ee952c40e0b42727c6c5299d1b7d7b1b91737265357769825b616e",
+ "version": "0.10.138",
+ "archivo": "app-0.10.138.asar",
+ "sha256": "bfb305b2f11a71a661d4c5841ce0916b4eb818f1d922b299e72497fe39659c9e",
  "size": 20198443,
- "notas": "Ruteo: ubicacion en lotes anteriores",
+ "notas": "Ruteo: maximo 30",
  "fecha": "2026-12-13"
 }

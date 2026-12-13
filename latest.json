@@ -1,8 +1,8 @@
 {
- "version": "0.10.133",
- "archivo": "app-0.10.133.asar",
- "sha256": "6cca8a51e21c493237f0a3244f6af759cf564aee46bba6483b7bb247530e85e5",
- "size": 20195990,
- "notas": "Ruteo: el orden vuelve a ser por cercania (horarios solo se anotan)",
+ "version": "0.10.134",
+ "archivo": "app-0.10.134.asar",
+ "sha256": "66fcbe0bf427289aa8a1ee6c072fd67222591d43a1edeccbacba1fbb56aa6f58",
+ "size": 20196750,
+ "notas": "Ruteo: orden por camino mas corto",
  "fecha": "2026-12-13"
 }

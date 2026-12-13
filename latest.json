@@ -1,8 +1,8 @@
 {
- "version": "0.10.157",
- "archivo": "app-0.10.157.asar",
- "sha256": "9e1b96cb93002b0b697a1552096feaa2e8ae3ae33b15a9a3b036604edb7612a2",
- "size": 20214378,
- "notas": "Ajuste al punto de eOrder mas cercano",
+ "version": "0.10.158",
+ "archivo": "app-0.10.158.asar",
+ "sha256": "eee2ecf4c5f7eaa1b66b075b40b3d5c727aa74555e59fb49ed5b558f7133b6e6",
+ "size": 20214659,
+ "notas": "Solo disponibles en eOrder",
  "fecha": "2026-12-13"
 }

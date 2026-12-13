@@ -1,8 +1,8 @@
 {
- "version": "0.10.141",
- "archivo": "app-0.10.141.asar",
- "sha256": "f9ef8776388b45aa0f3b3bb42e4112862bad99fa2ddaa727ccfedad57725806c",
- "size": 20200253,
- "notas": "Ruteo: mas espera al buscar y copiar",
+ "version": "0.10.142",
+ "archivo": "app-0.10.142.asar",
+ "sha256": "5e486db50974a8312c95d804cbf2e78c7b7b188250947d820708f8a82ba2d166",
+ "size": 20202640,
+ "notas": "Ruteo: recupera eOrder trabado",
  "fecha": "2026-12-13"
 }

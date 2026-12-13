@@ -1,8 +1,8 @@
 {
- "version": "0.10.127",
- "archivo": "app-0.10.127.asar",
- "sha256": "10c308ebfb5ccffdb5057a8661d0ce73b04dbe65e4f63f573589b24f4c67ea14",
- "size": 20197429,
- "notas": "Ruteo: corrige recorridos desparramados con lotes juntos",
+ "version": "0.10.128",
+ "archivo": "app-0.10.128.asar",
+ "sha256": "90b069f7b62ffe459bfe70c21b2a5db20d0ab93c742d6baffec066cbe25f8674",
+ "size": 20200121,
+ "notas": "Ruteo: estimacion de horas y limite antes del mediodia",
  "fecha": "2026-12-13"
 }

@@ -1,8 +1,8 @@
 {
- "version": "0.10.159",
- "archivo": "app-0.10.159.asar",
- "sha256": "ee799b29df68da1e3b52fe3c9a08b0f2d488116dd8197c073ceebacd50764c42",
- "size": 20214737,
- "notas": "Cercania manda sobre cuota adentro/afuera",
+ "version": "0.10.160",
+ "archivo": "app-0.10.160.asar",
+ "sha256": "540e220a28383efc11a62fe63729aa7df97934d04fcc4e2a7a4d5caf39d07929",
+ "size": 20217153,
+ "notas": "Estilo Barrido por defecto",
  "fecha": "2026-12-13"
 }

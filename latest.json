@@ -1,8 +1,8 @@
 {
- "version": "0.10.132",
- "archivo": "app-0.10.132.asar",
- "sha256": "e5d2f78c214191886e9bde209d1d76e035521e24fb69d701a35a1e44c5724f78",
- "size": 20197177,
- "notas": "Ruteo: horarios de encargados siempre, sin franjas",
+ "version": "0.10.133",
+ "archivo": "app-0.10.133.asar",
+ "sha256": "6cca8a51e21c493237f0a3244f6af759cf564aee46bba6483b7bb247530e85e5",
+ "size": 20195990,
+ "notas": "Ruteo: el orden vuelve a ser por cercania (horarios solo se anotan)",
  "fecha": "2026-12-13"
 }

@@ -1,8 +1,8 @@
 {
- "version": "0.10.152",
- "archivo": "app-0.10.152.asar",
- "sha256": "17962d0bb2f55351d07730aed4a76a4bfcabaabcd7a11e3f6baee3bc1da0263e",
- "size": 20211490,
- "notas": "Cercania con todo el lote",
+ "version": "0.10.153",
+ "archivo": "app-0.10.153.asar",
+ "sha256": "c33b092d89d93ab54cb6d0ca47adf03a8a2b5071ed72dd79d348b01ff0b6c884",
+ "size": 20211880,
+ "notas": "Posiciones eOrder por nro inspeccion",
  "fecha": "2026-12-13"
 }

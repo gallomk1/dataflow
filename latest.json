@@ -1,8 +1,8 @@
 {
- "version": "0.10.146",
- "archivo": "app-0.10.146.asar",
- "sha256": "699f72eef0eadbf92f43ce378f9d773899a201c63e229ed345de2209e3fb3dec",
- "size": 20208057,
- "notas": "Ruteo con posiciones reales de eOrder",
+ "version": "0.10.147",
+ "archivo": "app-0.10.147.asar",
+ "sha256": "1162389130282fd4142c0af88c34adddc6e776253b019eacf3c779e90e55ff63",
+ "size": 20208056,
+ "notas": "Pegado en bloque con control de Clipboard",
  "fecha": "2026-12-13"
 }

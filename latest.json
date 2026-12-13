@@ -1,8 +1,8 @@
 {
- "version": "0.10.136",
- "archivo": "app-0.10.136.asar",
- "sha256": "2d67a8105b818270341bcf7eeea305cdfc13cf29fc5539b190c5a252a5f0be7f",
- "size": 20197210,
- "notas": "Ruteo: aisladas por cercanas",
+ "version": "0.10.137",
+ "archivo": "app-0.10.137.asar",
+ "sha256": "a48d7dc0b9ee952c40e0b42727c6c5299d1b7d7b1b91737265357769825b616e",
+ "size": 20198443,
+ "notas": "Ruteo: ubicacion en lotes anteriores",
  "fecha": "2026-12-13"
 }

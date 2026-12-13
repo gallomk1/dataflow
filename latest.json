@@ -1,8 +1,8 @@
 {
- "version": "0.10.123",
- "archivo": "app-0.10.123.asar",
- "sha256": "45070d9c44ac7e9ef222b8af6ba8cfd12f0f82c499a2610ea095269980f54a85",
- "size": 20186202,
- "notas": "Franjas: solo la ultima observacion (Reprogramar o Cierre Jornada)",
- "fecha": "2026-12-12"
+ "version": "0.10.124",
+ "archivo": "app-0.10.124.asar",
+ "sha256": "c2a7b079b2afc1b13a95825fa9b890b62af8d737f995ba15a65b74e68cbaa6db",
+ "size": 20187530,
+ "notas": "Ruteo: prioridad por vencimiento (lotes viejos primero)",
+ "fecha": "2026-12-13"
 }

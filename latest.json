@@ -1,8 +1,8 @@
 {
- "version": "0.10.124",
- "archivo": "app-0.10.124.asar",
- "sha256": "c2a7b079b2afc1b13a95825fa9b890b62af8d737f995ba15a65b74e68cbaa6db",
- "size": 20187530,
- "notas": "Ruteo: prioridad por vencimiento (lotes viejos primero)",
+ "version": "0.10.125",
+ "archivo": "app-0.10.125.asar",
+ "sha256": "e4bdd6f0f3090fb8f79fd8377e12928be511cb21f2d52237d375349f81ec3c02",
+ "size": 20189306,
+ "notas": "Ruteo: completa el cupo de jefes con inspecciones ya cargadas",
  "fecha": "2026-12-13"
 }

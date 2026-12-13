@@ -1,8 +1,8 @@
 {
- "version": "0.10.142",
- "archivo": "app-0.10.142.asar",
- "sha256": "5e486db50974a8312c95d804cbf2e78c7b7b188250947d820708f8a82ba2d166",
- "size": 20202640,
- "notas": "Ruteo: recupera eOrder trabado",
+ "version": "0.10.143",
+ "archivo": "app-0.10.143.asar",
+ "sha256": "6f417d6aaef982f50d272e50e98be9b6d1292ab0f0ee19b26bbe0dbb2ddc9493",
+ "size": 20203422,
+ "notas": "Ruteo: afuera al final",
  "fecha": "2026-12-13"
 }

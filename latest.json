@@ -1,8 +1,8 @@
 {
- "version": "0.10.148",
- "archivo": "app-0.10.148.asar",
- "sha256": "8d1be9890bfdff7fb3cfc09514e17fbedbf218825246df52818a6f7a84370551",
- "size": 20209199,
- "notas": "Sin repetidos ni asignados a otro jefe",
+ "version": "0.10.149",
+ "archivo": "app-0.10.149.asar",
+ "sha256": "00f22404adf3316c88ffba144c8d0843814df168a911b700aac32e3fa8122003",
+ "size": 20210189,
+ "notas": "Salto maximo 10 cuadras",
  "fecha": "2026-12-13"
 }

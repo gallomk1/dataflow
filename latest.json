@@ -1,8 +1,8 @@
 {
- "version": "0.10.155",
- "archivo": "app-0.10.155.asar",
- "sha256": "b2731c51d4aca7030d8a20c246e0c839b9d51275e1b01a0c7bd03c7ebcdb8437",
- "size": 20213036,
- "notas": "Posiciones eOrder por cualquier codigo",
+ "version": "0.10.156",
+ "archivo": "app-0.10.156.asar",
+ "sha256": "99840a70c8d46c0d6ac43ea3bd2f2a41652dd8241941a48f2d8017818f2bddee",
+ "size": 20213176,
+ "notas": "Recorrido completo sin importar clase",
  "fecha": "2026-12-13"
 }

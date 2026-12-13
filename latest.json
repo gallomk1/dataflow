@@ -1,8 +1,8 @@
 {
- "version": "0.10.134",
- "archivo": "app-0.10.134.asar",
- "sha256": "66fcbe0bf427289aa8a1ee6c072fd67222591d43a1edeccbacba1fbb56aa6f58",
- "size": 20196750,
- "notas": "Ruteo: orden por camino mas corto",
+ "version": "0.10.135",
+ "archivo": "app-0.10.135.asar",
+ "sha256": "ecf3f9b2bc3e4ca32cbf93aac5e3d7c5b3ce0d3a8587c14769e6c65c604e27ed",
+ "size": 20196911,
+ "notas": "Ruteo: adentro exacto, resto afuera",
  "fecha": "2026-12-13"
 }

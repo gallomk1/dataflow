@@ -1,8 +1,8 @@
 {
- "version": "0.10.140",
- "archivo": "app-0.10.140.asar",
- "sha256": "5e61cf54b95465833958d6a75e2d1056000ed86605accb2d79a0c780799de5c7",
- "size": 20200083,
- "notas": "Ruteo Borde: hasta 4 dispersas",
+ "version": "0.10.141",
+ "archivo": "app-0.10.141.asar",
+ "sha256": "f9ef8776388b45aa0f3b3bb42e4112862bad99fa2ddaa727ccfedad57725806c",
+ "size": 20200253,
+ "notas": "Ruteo: mas espera al buscar y copiar",
  "fecha": "2026-12-13"
 }

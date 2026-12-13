@@ -1,8 +1,8 @@
 {
- "version": "0.10.145",
- "archivo": "app-0.10.145.asar",
- "sha256": "72aa0c00d3b74d2ca5dffddf312d6fec4382aaa78832dbad67abc8d9e79cca50",
- "size": 20206423,
- "notas": "Ruteo: pega de a una en orden",
+ "version": "0.10.146",
+ "archivo": "app-0.10.146.asar",
+ "sha256": "699f72eef0eadbf92f43ce378f9d773899a201c63e229ed345de2209e3fb3dec",
+ "size": 20208057,
+ "notas": "Ruteo con posiciones reales de eOrder",
  "fecha": "2026-12-13"
 }

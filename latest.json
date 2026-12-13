@@ -1,8 +1,8 @@
 {
- "version": "0.10.150",
- "archivo": "app-0.10.150.asar",
- "sha256": "3322893a601688a3c186afa33fd7b37abe7e762b973946fff4d63f9f7c0d16b3",
- "size": 20210185,
- "notas": "Salto maximo 1 cuadra",
+ "version": "0.10.151",
+ "archivo": "app-0.10.151.asar",
+ "sha256": "52e079fb013ae4bbfc2a9d09b14993d03c7fc98de4ef16b787ed55c978163b9c",
+ "size": 20211095,
+ "notas": "Reemplazo de inspecciones no disponibles",
  "fecha": "2026-12-13"
 }

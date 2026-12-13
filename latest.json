@@ -1,8 +1,8 @@
 {
- "version": "0.10.125",
- "archivo": "app-0.10.125.asar",
- "sha256": "e4bdd6f0f3090fb8f79fd8377e12928be511cb21f2d52237d375349f81ec3c02",
- "size": 20189306,
- "notas": "Ruteo: completa el cupo de jefes con inspecciones ya cargadas",
+ "version": "0.10.126",
+ "archivo": "app-0.10.126.asar",
+ "sha256": "b8631299d6de5c7afaad07401f36c17067edf3e7f7e7a9d918e690d9d4cae539",
+ "size": 20196733,
+ "notas": "Ruteo: reporte de actividad, completa jefes con inspecciones ya cargadas",
  "fecha": "2026-12-13"
 }

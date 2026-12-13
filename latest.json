@@ -1,8 +1,8 @@
 {
- "version": "0.10.139",
- "archivo": "app-0.10.139.asar",
- "sha256": "9fd0086c7188dc8c84e5240c1b56629fa7681c1e8a5f126dbdaf178a2754be5a",
- "size": 20199907,
- "notas": "Ruteo: estilo cerca / borde",
+ "version": "0.10.140",
+ "archivo": "app-0.10.140.asar",
+ "sha256": "5e61cf54b95465833958d6a75e2d1056000ed86605accb2d79a0c780799de5c7",
+ "size": 20200083,
+ "notas": "Ruteo Borde: hasta 4 dispersas",
  "fecha": "2026-12-13"
 }

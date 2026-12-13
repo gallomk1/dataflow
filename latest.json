@@ -1,8 +1,8 @@
 {
- "version": "0.10.126",
- "archivo": "app-0.10.126.asar",
- "sha256": "b8631299d6de5c7afaad07401f36c17067edf3e7f7e7a9d918e690d9d4cae539",
- "size": 20196733,
- "notas": "Ruteo: reporte de actividad, completa jefes con inspecciones ya cargadas",
+ "version": "0.10.127",
+ "archivo": "app-0.10.127.asar",
+ "sha256": "10c308ebfb5ccffdb5057a8661d0ce73b04dbe65e4f63f573589b24f4c67ea14",
+ "size": 20197429,
+ "notas": "Ruteo: corrige recorridos desparramados con lotes juntos",
  "fecha": "2026-12-13"
 }

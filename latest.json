@@ -1,8 +1,8 @@
 {
- "version": "0.10.158",
- "archivo": "app-0.10.158.asar",
- "sha256": "eee2ecf4c5f7eaa1b66b075b40b3d5c727aa74555e59fb49ed5b558f7133b6e6",
- "size": 20214659,
- "notas": "Solo disponibles en eOrder",
+ "version": "0.10.159",
+ "archivo": "app-0.10.159.asar",
+ "sha256": "ee799b29df68da1e3b52fe3c9a08b0f2d488116dd8197c073ceebacd50764c42",
+ "size": 20214737,
+ "notas": "Cercania manda sobre cuota adentro/afuera",
  "fecha": "2026-12-13"
 }

@@ -1,8 +1,8 @@
 {
- "version": "0.10.143",
- "archivo": "app-0.10.143.asar",
- "sha256": "6f417d6aaef982f50d272e50e98be9b6d1292ab0f0ee19b26bbe0dbb2ddc9493",
- "size": 20203422,
- "notas": "Ruteo: afuera al final",
+ "version": "0.10.144",
+ "archivo": "app-0.10.144.asar",
+ "sha256": "32e44a519d78bb6294c4803d4a7154f0836bc1f590d18aeee3a2b9e1fdf31fb5",
+ "size": 20204763,
+ "notas": "Ruteo: X alternativa afuera",
  "fecha": "2026-12-13"
 }

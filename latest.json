@@ -1,8 +1,8 @@
 {
- "version": "0.10.168",
- "archivo": "app-0.10.168.asar",
- "sha256": "23940f0ebae8cb9764df666195e8b7f85dadf711148861b0df12e6c523338c1a",
- "size": 20223545,
- "notas": "Captura fresca obligatoria",
+ "version": "0.10.169",
+ "archivo": "app-0.10.169.asar",
+ "sha256": "28b10a938921567eebeac2d0170b168f722edad1e2cc252355eef695ee2eb3f1",
+ "size": 20225153,
+ "notas": "Listado completo con paginas",
  "fecha": "2026-12-14"
 }

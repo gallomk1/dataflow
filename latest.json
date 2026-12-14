@@ -1,8 +1,8 @@
 {
- "version": "0.10.174",
- "archivo": "app-0.10.174.asar",
- "sha256": "5327db1831285e8e8d6a170fd1adfe9312371e643b81ecac7e8e3b62731f1941",
- "size": 20235769,
- "notas": "Menu Mapa propio y estilo Google",
+ "version": "0.10.175",
+ "archivo": "app-0.10.175.asar",
+ "sha256": "40fac5bfbba169a33b82943a4730405341765094e494a29499e720dabebab77c",
+ "size": 20235770,
+ "notas": "Menu Mapa propio y estilo Google (corrige 174)",
  "fecha": "2026-12-14"
 }

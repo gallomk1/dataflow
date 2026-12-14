@@ -1,8 +1,8 @@
 {
- "version": "0.10.165",
- "archivo": "app-0.10.165.asar",
- "sha256": "d738414daeff4757677b48030341ff0b6a072fb40530ffd150ff4cac83233644",
- "size": 20219421,
- "notas": "Pega de a una en orden",
+ "version": "0.10.166",
+ "archivo": "app-0.10.166.asar",
+ "sha256": "324d799d2d853991d342def140cdb4ed0c137f093b225caa4c5c5ff0faad868e",
+ "size": 20221378,
+ "notas": "Une listado eOrder con mapa",
  "fecha": "2026-12-14"
 }

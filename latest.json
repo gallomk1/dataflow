@@ -1,8 +1,8 @@
 {
- "version": "0.10.172",
- "archivo": "app-0.10.172.asar",
- "sha256": "dc0772d28b5eb582d511271ca6a7d18818b870c1368b02eeaf1d3846223ce0ac",
- "size": 20235237,
- "notas": "Mapa por calles y Google Maps",
+ "version": "0.10.173",
+ "archivo": "app-0.10.173.asar",
+ "sha256": "67b49f817979b5500b84366cac37d5238cce484d979d4989f89d0ffe55adc9a6",
+ "size": 20235758,
+ "notas": "Mapa con diseno de recorrido",
  "fecha": "2026-12-14"
 }

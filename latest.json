@@ -1,8 +1,8 @@
 {
- "version": "0.10.169",
- "archivo": "app-0.10.169.asar",
- "sha256": "28b10a938921567eebeac2d0170b168f722edad1e2cc252355eef695ee2eb3f1",
- "size": 20225153,
- "notas": "Listado completo con paginas",
+ "version": "0.10.170",
+ "archivo": "app-0.10.170.asar",
+ "sha256": "a741aabfbb9e771ea8a9fcf50be6dc38624f871f707298adc915e3bd445f2563",
+ "size": 20232136,
+ "notas": "Sector Mapa de direcciones",
  "fecha": "2026-12-14"
 }

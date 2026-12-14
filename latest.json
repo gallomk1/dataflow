@@ -1,8 +1,8 @@
 {
- "version": "0.10.161",
- "archivo": "app-0.10.161.asar",
- "sha256": "c688b189e68db4bf30ee11cca4999d0a9833b0831a93a3e2703633a518465cef",
- "size": 20218264,
- "notas": "Ruteo desde el celular con jefe puntual",
- "fecha": "2026-12-13"
+ "version": "0.10.162",
+ "archivo": "app-0.10.162.asar",
+ "sha256": "31138721cb05027a4634cd204764f93f5182c1cd1e22745eee795a3da747562a",
+ "size": 20218462,
+ "notas": "Siempre abre en Barrido y 1 cuadra",
+ "fecha": "2026-12-14"
 }

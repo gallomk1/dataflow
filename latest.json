@@ -1,8 +1,8 @@
 {
- "version": "0.10.170",
- "archivo": "app-0.10.170.asar",
- "sha256": "a741aabfbb9e771ea8a9fcf50be6dc38624f871f707298adc915e3bd445f2563",
- "size": 20232136,
- "notas": "Sector Mapa de direcciones",
+ "version": "0.10.171",
+ "archivo": "app-0.10.171.asar",
+ "sha256": "5fb06324da1b416727b185213d64d64d8ec23ae28d3754d208dfc9da0ee4dbbb",
+ "size": 20235237,
+ "notas": "Mapa por calles y Google Maps",
  "fecha": "2026-12-14"
 }

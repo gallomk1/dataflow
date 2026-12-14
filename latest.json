@@ -1,8 +1,8 @@
 {
- "version": "0.10.179",
- "archivo": "app-0.10.179.asar",
- "sha256": "f01d1608a49dd754a5252b4bea5e9f8cbbd28098648ebe90017d45085cfa3574",
- "size": 20237079,
- "notas": "DEMO: Resultado exacto",
+ "version": "0.10.180",
+ "archivo": "app-0.10.180.asar",
+ "sha256": "6c09e5f42e0ff55d876d779551bf445713b32b82645f90acbd35bf394a43be28",
+ "size": 20237212,
+ "notas": "DEMO: Causal Reprogramar Intervencion",
  "fecha": "2026-12-14"
 }

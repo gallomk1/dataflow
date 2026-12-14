@@ -1,8 +1,8 @@
 {
- "version": "0.10.162",
- "archivo": "app-0.10.162.asar",
- "sha256": "31138721cb05027a4634cd204764f93f5182c1cd1e22745eee795a3da747562a",
- "size": 20218462,
- "notas": "Siempre abre en Barrido y 1 cuadra",
+ "version": "0.10.163",
+ "archivo": "app-0.10.163.asar",
+ "sha256": "d5852a8cf4814f58c6f541f0e617ed89485643169ddf815d88a475b0438aca0b",
+ "size": 20218719,
+ "notas": "Inicio variable del recorrido",
  "fecha": "2026-12-14"
 }

@@ -1,8 +1,8 @@
 {
- "version": "0.10.176",
- "archivo": "app-0.10.176.asar",
- "sha256": "e3a629639df668efd1f9d61ffa9269dbfdc39b2347f4d7728cdfd4991dbe069c",
- "size": 20236243,
- "notas": "Mapa con foto Street View",
+ "version": "0.10.177",
+ "archivo": "app-0.10.177.asar",
+ "sha256": "841d834b4f88dcfaa8f8d4fc6d82ad2a17771a03c8a3f3e87c6931f245bffbb4",
+ "size": 20236737,
+ "notas": "DEMO: Detener y cerrar liberan la revision",
  "fecha": "2026-12-14"
 }

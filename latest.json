@@ -1,8 +1,8 @@
 {
- "version": "0.10.175",
- "archivo": "app-0.10.175.asar",
- "sha256": "40fac5bfbba169a33b82943a4730405341765094e494a29499e720dabebab77c",
- "size": 20235770,
- "notas": "Menu Mapa propio y estilo Google (corrige 174)",
+ "version": "0.10.176",
+ "archivo": "app-0.10.176.asar",
+ "sha256": "e3a629639df668efd1f9d61ffa9269dbfdc39b2347f4d7728cdfd4991dbe069c",
+ "size": 20236243,
+ "notas": "Mapa con foto Street View",
  "fecha": "2026-12-14"
 }

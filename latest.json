@@ -1,8 +1,8 @@
 {
- "version": "0.10.178",
- "archivo": "app-0.10.178.asar",
- "sha256": "6a888048e6181821301cea98b2ccaa3afb284f4f9e4f75f24aed5896cc257231",
- "size": 20237061,
- "notas": "Cuentas: campo Empresa para eOrder",
+ "version": "0.10.179",
+ "archivo": "app-0.10.179.asar",
+ "sha256": "f01d1608a49dd754a5252b4bea5e9f8cbbd28098648ebe90017d45085cfa3574",
+ "size": 20237079,
+ "notas": "DEMO: Resultado exacto",
  "fecha": "2026-12-14"
 }

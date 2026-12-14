@@ -1,8 +1,8 @@
 {
- "version": "0.10.177",
- "archivo": "app-0.10.177.asar",
- "sha256": "841d834b4f88dcfaa8f8d4fc6d82ad2a17771a03c8a3f3e87c6931f245bffbb4",
- "size": 20236737,
- "notas": "DEMO: Detener y cerrar liberan la revision",
+ "version": "0.10.178",
+ "archivo": "app-0.10.178.asar",
+ "sha256": "6a888048e6181821301cea98b2ccaa3afb284f4f9e4f75f24aed5896cc257231",
+ "size": 20237061,
+ "notas": "Cuentas: campo Empresa para eOrder",
  "fecha": "2026-12-14"
 }

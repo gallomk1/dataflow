@@ -1,8 +1,8 @@
 {
- "version": "0.10.166",
- "archivo": "app-0.10.166.asar",
- "sha256": "324d799d2d853991d342def140cdb4ed0c137f093b225caa4c5c5ff0faad868e",
- "size": 20221378,
- "notas": "Une listado eOrder con mapa",
+ "version": "0.10.167",
+ "archivo": "app-0.10.167.asar",
+ "sha256": "139225ec8c60cf431ccc9ca71dc700e80b1d476aed963d85d6827a8e4ef7be9d",
+ "size": 20223160,
+ "notas": "Lee listado de programables",
  "fecha": "2026-12-14"
 }

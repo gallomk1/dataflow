@@ -1,8 +1,8 @@
 {
- "version": "0.10.163",
- "archivo": "app-0.10.163.asar",
- "sha256": "d5852a8cf4814f58c6f541f0e617ed89485643169ddf815d88a475b0438aca0b",
- "size": 20218719,
- "notas": "Inicio variable del recorrido",
+ "version": "0.10.164",
+ "archivo": "app-0.10.164.asar",
+ "sha256": "8404df691be02ee30394a9bf9e511d83837c233a93016945f36c9ae9875392c7",
+ "size": 20219420,
+ "notas": "Captura automatica al armar",
  "fecha": "2026-12-14"
 }

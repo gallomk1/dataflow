@@ -1,8 +1,8 @@
 {
- "version": "0.10.173",
- "archivo": "app-0.10.173.asar",
- "sha256": "67b49f817979b5500b84366cac37d5238cce484d979d4989f89d0ffe55adc9a6",
- "size": 20235758,
- "notas": "Mapa con diseno de recorrido",
+ "version": "0.10.174",
+ "archivo": "app-0.10.174.asar",
+ "sha256": "5327db1831285e8e8d6a170fd1adfe9312371e643b81ecac7e8e3b62731f1941",
+ "size": 20235769,
+ "notas": "Menu Mapa propio y estilo Google",
  "fecha": "2026-12-14"
 }

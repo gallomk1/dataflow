@@ -1,8 +1,8 @@
 {
- "version": "0.10.167",
- "archivo": "app-0.10.167.asar",
- "sha256": "139225ec8c60cf431ccc9ca71dc700e80b1d476aed963d85d6827a8e4ef7be9d",
- "size": 20223160,
- "notas": "Lee listado de programables",
+ "version": "0.10.168",
+ "archivo": "app-0.10.168.asar",
+ "sha256": "23940f0ebae8cb9764df666195e8b7f85dadf711148861b0df12e6c523338c1a",
+ "size": 20223545,
+ "notas": "Captura fresca obligatoria",
  "fecha": "2026-12-14"
 }

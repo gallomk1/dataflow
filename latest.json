@@ -1,8 +1,8 @@
 {
- "version": "0.10.164",
- "archivo": "app-0.10.164.asar",
- "sha256": "8404df691be02ee30394a9bf9e511d83837c233a93016945f36c9ae9875392c7",
- "size": 20219420,
- "notas": "Captura automatica al armar",
+ "version": "0.10.165",
+ "archivo": "app-0.10.165.asar",
+ "sha256": "d738414daeff4757677b48030341ff0b6a072fb40530ffd150ff4cac83233644",
+ "size": 20219421,
+ "notas": "Pega de a una en orden",
  "fecha": "2026-12-14"
 }

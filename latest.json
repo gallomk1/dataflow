@@ -1,8 +1,8 @@
 {
- "version": "0.10.181",
- "archivo": "app-0.10.181.asar",
- "sha256": "eb454826fbcea16e230c566cae5137c71b8982dcf513f5f8dfbf6c233f749271",
- "size": 20251396,
- "notas": "Pedidos pendientes (Calipso) en Devoluciones",
+ "version": "0.10.182",
+ "archivo": "app-0.10.182.asar",
+ "sha256": "6efa2cbcc3368522270648eb6f790e79c4efe197e01540650856d2c98a3aced2",
+ "size": 20251638,
+ "notas": "Calipso: ingreso con campo @",
  "fecha": "2026-12-15"
 }

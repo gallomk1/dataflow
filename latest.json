@@ -1,8 +1,8 @@
 {
- "version": "0.10.183",
- "archivo": "app-0.10.183.asar",
- "sha256": "3b156c2c96e829243f84889fb0e2e93a7d2dc7ed5c83dc08f2eec0fe19a8f268",
- "size": 20253404,
- "notas": "Pedidos pendientes: Estado Todo",
+ "version": "0.10.184",
+ "archivo": "app-0.10.184.asar",
+ "sha256": "d1f6927defe0643a9c1f48938e763cc757970d10de1e93ca6e8398915712b1f9",
+ "size": 20255659,
+ "notas": "Pedidos pendientes: filtro de columnas y Pedido angosto",
  "fecha": "2026-12-15"
 }

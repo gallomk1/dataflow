@@ -1,8 +1,8 @@
 {
- "version": "0.10.182",
- "archivo": "app-0.10.182.asar",
- "sha256": "6efa2cbcc3368522270648eb6f790e79c4efe197e01540650856d2c98a3aced2",
- "size": 20251638,
- "notas": "Calipso: ingreso con campo @",
+ "version": "0.10.183",
+ "archivo": "app-0.10.183.asar",
+ "sha256": "3b156c2c96e829243f84889fb0e2e93a7d2dc7ed5c83dc08f2eec0fe19a8f268",
+ "size": 20253404,
+ "notas": "Pedidos pendientes: Estado Todo",
  "fecha": "2026-12-15"
 }

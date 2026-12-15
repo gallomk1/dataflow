@@ -1,8 +1,8 @@
 {
- "version": "0.10.185",
- "archivo": "app-0.10.185.asar",
- "sha256": "7d4e179b3e33c41c85f6e141a12fbde6eca31870c03171a13ce25123dd6b3f3b",
- "size": 20259379,
- "notas": "Pedidos pendientes: filtros desplegables por columna",
+ "version": "0.10.186",
+ "archivo": "app-0.10.186.asar",
+ "sha256": "25016424a8487b5ad97ff6f92c1a1f4fa49c32339f685c726ccc0382a26dedf7",
+ "size": 20259966,
+ "notas": "Pedidos pendientes: Destinatario y filas sin pedido",
  "fecha": "2026-12-15"
 }

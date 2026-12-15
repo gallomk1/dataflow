@@ -1,8 +1,8 @@
 {
- "version": "0.10.180",
- "archivo": "app-0.10.180.asar",
- "sha256": "6c09e5f42e0ff55d876d779551bf445713b32b82645f90acbd35bf394a43be28",
- "size": 20237212,
- "notas": "DEMO: Causal Reprogramar Intervencion",
- "fecha": "2026-12-14"
+ "version": "0.10.181",
+ "archivo": "app-0.10.181.asar",
+ "sha256": "eb454826fbcea16e230c566cae5137c71b8982dcf513f5f8dfbf6c233f749271",
+ "size": 20251396,
+ "notas": "Pedidos pendientes (Calipso) en Devoluciones",
+ "fecha": "2026-12-15"
 }

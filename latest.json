@@ -1,8 +1,8 @@
 {
- "version": "0.10.187",
- "archivo": "app-0.10.187.asar",
- "sha256": "9d20ae29e1e82ef31d9b14d7d4f10bb75ea10c25c02151531f1df8a14fcb7077",
- "size": 20260720,
- "notas": "Ruteo: Excel 1 y 3 del hosting en el programa",
+ "version": "0.10.188",
+ "archivo": "app-0.10.188.asar",
+ "sha256": "c895315604c2d32e7f8a9c1d42e35448b45ee9283c44e9fdb7eabb60427173db",
+ "size": 20278601,
+ "notas": "Lote Especial: Individuales y Cliente 0",
  "fecha": "2026-12-16"
 }

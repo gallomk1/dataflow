@@ -1,8 +1,8 @@
 {
- "version": "0.10.186",
- "archivo": "app-0.10.186.asar",
- "sha256": "25016424a8487b5ad97ff6f92c1a1f4fa49c32339f685c726ccc0382a26dedf7",
- "size": 20259966,
- "notas": "Pedidos pendientes: Destinatario y filas sin pedido",
- "fecha": "2026-12-15"
+ "version": "0.10.187",
+ "archivo": "app-0.10.187.asar",
+ "sha256": "9d20ae29e1e82ef31d9b14d7d4f10bb75ea10c25c02151531f1df8a14fcb7077",
+ "size": 20260720,
+ "notas": "Ruteo: Excel 1 y 3 del hosting en el programa",
+ "fecha": "2026-12-16"
 }

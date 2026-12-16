@@ -1,8 +1,8 @@
 {
- "version": "0.10.188",
- "archivo": "app-0.10.188.asar",
- "sha256": "c895315604c2d32e7f8a9c1d42e35448b45ee9283c44e9fdb7eabb60427173db",
- "size": 20278601,
- "notas": "Lote Especial: Individuales y Cliente 0",
+ "version": "0.10.189",
+ "archivo": "app-0.10.189.asar",
+ "sha256": "238284c67cd0586e61b4f56b7b90b59212846ce12dd63c9e7e0d9fa9b1f67345",
+ "size": 20278655,
+ "notas": "Individuales: Resultado = Observaciones",
  "fecha": "2026-12-16"
 }

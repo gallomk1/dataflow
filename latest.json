@@ -1,8 +1,8 @@
 {
- "version": "0.10.189",
- "archivo": "app-0.10.189.asar",
- "sha256": "238284c67cd0586e61b4f56b7b90b59212846ce12dd63c9e7e0d9fa9b1f67345",
- "size": 20278655,
- "notas": "Individuales: Resultado = Observaciones",
- "fecha": "2026-12-16"
+ "version": "0.10.190",
+ "archivo": "app-0.10.190.asar",
+ "sha256": "9b48ff5f6ad9271895090067ad2cd840756d9d423ba66db3672267b8a2e3cf7f",
+ "size": 20283482,
+ "notas": "Color por lote en Ruteo",
+ "fecha": "2026-12-17"
 }

@@ -1,8 +1,8 @@
 {
- "version": "0.10.190",
- "archivo": "app-0.10.190.asar",
- "sha256": "9b48ff5f6ad9271895090067ad2cd840756d9d423ba66db3672267b8a2e3cf7f",
- "size": 20283482,
- "notas": "Color por lote en Ruteo",
- "fecha": "2026-12-17"
+ "version": "0.10.191",
+ "archivo": "app-0.10.191.asar",
+ "sha256": "9bd00e0c364bf03ec2e3566bcb48c186b13d304d34f02ab773f700e3750e6204",
+ "size": 20284030,
+ "notas": "Calipso: ingreso con cuenta guardada reforzado",
+ "fecha": "2026-12-19"
 }

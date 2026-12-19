@@ -1,8 +1,8 @@
 {
- "version": "0.10.197",
- "archivo": "app-0.10.197.asar",
- "sha256": "5a6c6d229ee742fb83b4b534bbf64350e174e644de2ebacb5c01b795ffcb3d4e",
- "size": 20287864,
- "notas": "Pedidos pendientes: campo Desde Fecha robusto",
+ "version": "0.10.198",
+ "archivo": "app-0.10.198.asar",
+ "sha256": "8b097a03bdb811d7adea72155d51fb4d07a2f72f44c5289138eadc74b07df1c6",
+ "size": 20288126,
+ "notas": "Ventanas visibles en lo manual",
  "fecha": "2026-12-19"
 }

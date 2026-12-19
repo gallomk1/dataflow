@@ -1,8 +1,8 @@
 {
- "version": "0.10.199",
- "archivo": "app-0.10.199.asar",
- "sha256": "149c612ad33cf52df27375decb441b1d935139bc1049d1b35522d8c89d84b211",
+ "version": "0.10.200",
+ "archivo": "app-0.10.200.asar",
+ "sha256": "08f20f9fc6146016866756e647d7777f889ab981a7c98af20064884cc65705cb",
  "size": 20288541,
- "notas": "Pedidos pendientes: ignora Frecuentes, 5 meses",
+ "notas": "Pagina V3.94 y extension 4.76",
  "fecha": "2026-12-19"
 }

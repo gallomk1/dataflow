@@ -1,8 +1,8 @@
 {
- "version": "0.10.196",
- "archivo": "app-0.10.196.asar",
- "sha256": "a97700f2e49fd16af0da09c4483ffab4421cd2478ec6f153693ad4c5ec0da219",
- "size": 20286886,
- "notas": "Extensión 4.75 y guardia en Pedidos pendientes",
+ "version": "0.10.197",
+ "archivo": "app-0.10.197.asar",
+ "sha256": "5a6c6d229ee742fb83b4b534bbf64350e174e644de2ebacb5c01b795ffcb3d4e",
+ "size": 20287864,
+ "notas": "Pedidos pendientes: campo Desde Fecha robusto",
  "fecha": "2026-12-19"
 }

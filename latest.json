@@ -1,8 +1,8 @@
 {
- "version": "0.10.193",
- "archivo": "app-0.10.193.asar",
- "sha256": "9ec957f3a884e95de388b5a29f0451d5f0e5a61e582326aaf0b16769ecc8f3a4",
- "size": 20284953,
- "notas": "Versión visible en el menú del administrador",
+ "version": "0.10.194",
+ "archivo": "app-0.10.194.asar",
+ "sha256": "ab7c26d63d5beef40dc69aa599996d863d56d5a2a545d3e935d045cb07ad6f2e",
+ "size": 20285164,
+ "notas": "Versión unificada en login y menú",
  "fecha": "2026-12-19"
 }

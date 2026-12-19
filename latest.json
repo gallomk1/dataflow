@@ -1,8 +1,8 @@
 {
- "version": "0.10.191",
- "archivo": "app-0.10.191.asar",
- "sha256": "9bd00e0c364bf03ec2e3566bcb48c186b13d304d34f02ab773f700e3750e6204",
- "size": 20284030,
- "notas": "Calipso: ingreso con cuenta guardada reforzado",
+ "version": "0.10.192",
+ "archivo": "app-0.10.192.asar",
+ "sha256": "ecf6622cf6545cf8daba543ed4b0e8fd00aac20081b371de0295b19dcaccf109",
+ "size": 20284703,
+ "notas": "Cierre jornada laboral no suma visita",
  "fecha": "2026-12-19"
 }

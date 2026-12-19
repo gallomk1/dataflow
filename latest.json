@@ -1,8 +1,8 @@
 {
- "version": "0.10.194",
- "archivo": "app-0.10.194.asar",
- "sha256": "ab7c26d63d5beef40dc69aa599996d863d56d5a2a545d3e935d045cb07ad6f2e",
- "size": 20285164,
- "notas": "Versión unificada en login y menú",
+ "version": "0.10.195",
+ "archivo": "app-0.10.195.asar",
+ "sha256": "7d51e6ec4903385137c18b4c919d18db0363b20c5c067baae7245a578f0c912a",
+ "size": 20286587,
+ "notas": "Pedidos pendientes: Cargar Excel y captura ampliada",
  "fecha": "2026-12-19"
 }

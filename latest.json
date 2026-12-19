@@ -1,8 +1,8 @@
 {
- "version": "0.10.195",
- "archivo": "app-0.10.195.asar",
- "sha256": "7d51e6ec4903385137c18b4c919d18db0363b20c5c067baae7245a578f0c912a",
- "size": 20286587,
- "notas": "Pedidos pendientes: Cargar Excel y captura ampliada",
+ "version": "0.10.196",
+ "archivo": "app-0.10.196.asar",
+ "sha256": "a97700f2e49fd16af0da09c4483ffab4421cd2478ec6f153693ad4c5ec0da219",
+ "size": 20286886,
+ "notas": "Extensión 4.75 y guardia en Pedidos pendientes",
  "fecha": "2026-12-19"
 }

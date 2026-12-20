@@ -1,8 +1,8 @@
 {
- "version": "0.10.203",
- "archivo": "app-0.10.203.asar",
- "sha256": "79f4aa9f6d3104814f2cc7375846bcde6ba5f0f9edb8389136b755141eb4a437",
- "size": 19625928,
- "notas": "Pedidos pendientes: columna Detalle mas angosta (pagina V3.96)",
+ "version": "0.10.204",
+ "archivo": "app-0.10.204.asar",
+ "sha256": "b61174d75071b8ddb1eef64a0a40295ae6df52cc28395886c61f269b2df8f028",
+ "size": 19626449,
+ "notas": "Pedidos pendientes: Descargar Excel respeta columnas y filtros (pagina V3.97)",
  "fecha": "2026-12-20"
 }

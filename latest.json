@@ -1,8 +1,8 @@
 {
- "version": "0.10.201",
- "archivo": "app-0.10.201.asar",
- "sha256": "f66cb9146a29046e5bb679d5a0250e7837df405faaecf5c9eb6a3b04f75f13eb",
- "size": 19625019,
- "notas": "Pedidos pendientes: respaldo que toma el Excel de Descargas",
+ "version": "0.10.202",
+ "archivo": "app-0.10.202.asar",
+ "sha256": "3fd947c8aed35588f429bc30b8409ee1c01c238f7d61485bc5dc72bd369617e0",
+ "size": 19625815,
+ "notas": "Pedidos pendientes: columna Demora (pagina V3.95)",
  "fecha": "2026-12-20"
 }

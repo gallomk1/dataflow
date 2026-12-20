@@ -1,8 +1,8 @@
 {
- "version": "0.10.202",
- "archivo": "app-0.10.202.asar",
- "sha256": "3fd947c8aed35588f429bc30b8409ee1c01c238f7d61485bc5dc72bd369617e0",
- "size": 19625815,
- "notas": "Pedidos pendientes: columna Demora (pagina V3.95)",
+ "version": "0.10.203",
+ "archivo": "app-0.10.203.asar",
+ "sha256": "79f4aa9f6d3104814f2cc7375846bcde6ba5f0f9edb8389136b755141eb4a437",
+ "size": 19625928,
+ "notas": "Pedidos pendientes: columna Detalle mas angosta (pagina V3.96)",
  "fecha": "2026-12-20"
 }

@@ -1,8 +1,8 @@
 {
- "version": "0.10.200",
- "archivo": "app-0.10.200.asar",
- "sha256": "08f20f9fc6146016866756e647d7777f889ab981a7c98af20064884cc65705cb",
- "size": 20288541,
- "notas": "Pagina V3.94 y extension 4.76",
- "fecha": "2026-12-19"
+ "version": "0.10.201",
+ "archivo": "app-0.10.201.asar",
+ "sha256": "f66cb9146a29046e5bb679d5a0250e7837df405faaecf5c9eb6a3b04f75f13eb",
+ "size": 19625019,
+ "notas": "Pedidos pendientes: respaldo que toma el Excel de Descargas",
+ "fecha": "2026-12-20"
 }

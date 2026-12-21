@@ -2,13 +2,7 @@
  "version": "0.10.205",
  "archivo": "app-0.10.205.asar",
  "sha256": "d13162c785562ad7731db51fc44b4d792746e084787c9432fe38ae908a1447c6",
- "notas": "Flota Exactian: no vuelve a cargar si ya esta en evaluacion o el archivo ya figura en el historial",
- "fecha": "2026-12-21"
-}
-{
- "version": "0.10.205",
- "archivo": "app-0.10.205.asar",
- "sha256": "19627249",
+ "size": 19627249,
  "notas": "Flota Exactian: no vuelve a cargar si ya esta en evaluacion o el archivo ya figura en el historial",
  "fecha": "2026-12-21"
 }

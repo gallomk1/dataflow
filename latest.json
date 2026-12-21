@@ -1,8 +1,14 @@
 {
- "version": "0.10.204",
- "archivo": "app-0.10.204.asar",
- "sha256": "b61174d75071b8ddb1eef64a0a40295ae6df52cc28395886c61f269b2df8f028",
- "size": 19626449,
- "notas": "Pedidos pendientes: Descargar Excel respeta columnas y filtros (pagina V3.97)",
- "fecha": "2026-12-20"
+ "version": "0.10.205",
+ "archivo": "app-0.10.205.asar",
+ "sha256": "d13162c785562ad7731db51fc44b4d792746e084787c9432fe38ae908a1447c6",
+ "notas": "Flota Exactian: no vuelve a cargar si ya esta en evaluacion o el archivo ya figura en el historial",
+ "fecha": "2026-12-21"
+}
+{
+ "version": "0.10.205",
+ "archivo": "app-0.10.205.asar",
+ "sha256": "19627249",
+ "notas": "Flota Exactian: no vuelve a cargar si ya esta en evaluacion o el archivo ya figura en el historial",
+ "fecha": "2026-12-21"
 }

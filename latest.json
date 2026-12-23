@@ -1,8 +1,8 @@
 {
- "version": "0.10.207",
- "archivo": "app-0.10.207.asar",
- "sha256": "a3819219529879ee4fe77c9bd199b841ca97df11cdce8b9d22ba70468b3a12b3",
- "size": 19627740,
- "notas": "Ruteo: color de lote uniforme (pagina V3.98)",
+ "version": "0.10.208",
+ "archivo": "app-0.10.208.asar",
+ "sha256": "50bc04f2fdd49cb73a9435636217a961dce27e066920ef47d67828da6953f4c7",
+ "size": 19629062,
+ "notas": "Robot: descargas a Documentos/DataFlow/descargas_robot y carga desde ahi",
  "fecha": "2026-12-23"
 }

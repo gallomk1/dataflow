@@ -1,8 +1,8 @@
 {
- "version": "0.10.206",
- "archivo": "app-0.10.206.asar",
- "sha256": "8bcbffc50f3ef8ec37712aaf0a7562ce4fb39120cf67514ce027f73e011183e8",
- "size": 19627249,
- "notas": "Excel 1 del robot: 45 dias hacia atras (visitas reales)",
+ "version": "0.10.207",
+ "archivo": "app-0.10.207.asar",
+ "sha256": "a3819219529879ee4fe77c9bd199b841ca97df11cdce8b9d22ba70468b3a12b3",
+ "size": 19627740,
+ "notas": "Ruteo: color de lote uniforme (pagina V3.98)",
  "fecha": "2026-12-23"
 }

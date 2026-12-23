@@ -1,8 +1,8 @@
 {
- "version": "0.10.212",
- "archivo": "app-0.10.212.asar",
- "sha256": "e63c4fe0378ada080afcb68c8137182784844d459c6caf7553369519b13e220c",
- "size": 19631047,
- "notas": "Crea la carpeta descargas_robot junto al programa al iniciar",
+ "version": "0.10.213",
+ "archivo": "app-0.10.213.asar",
+ "sha256": "c4772545ae6a5ef99151de15915d183db11da27b044a1144de2303ad993f4c9f",
+ "size": 19631237,
+ "notas": "Corrige: Descargar Excel del dashboard no se descargaba",
  "fecha": "2026-12-23"
 }

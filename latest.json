@@ -1,8 +1,8 @@
 {
- "version": "0.10.209",
- "archivo": "app-0.10.209.asar",
- "sha256": "ae34bb0f549f63a9c8c8a3b43929583c6b03539fc0cf85b528bf73821b980b76",
- "size": 19630307,
- "notas": "Robot: registro_robot.txt para diagnosticar descargas",
+ "version": "0.10.210",
+ "archivo": "app-0.10.210.asar",
+ "sha256": "cd3774809681549e5e0b7d32de816e2d617a1c3995b65f870f0921435ee5d71f",
+ "size": 19630446,
+ "notas": "Pedidos pendientes: espera mas el Excel y lo carga aunque llegue tarde (pagina V3.99)",
  "fecha": "2026-12-23"
 }

@@ -1,8 +1,8 @@
 {
- "version": "0.10.208",
- "archivo": "app-0.10.208.asar",
- "sha256": "50bc04f2fdd49cb73a9435636217a961dce27e066920ef47d67828da6953f4c7",
- "size": 19629062,
- "notas": "Robot: descargas a Documentos/DataFlow/descargas_robot y carga desde ahi",
+ "version": "0.10.209",
+ "archivo": "app-0.10.209.asar",
+ "sha256": "ae34bb0f549f63a9c8c8a3b43929583c6b03539fc0cf85b528bf73821b980b76",
+ "size": 19630307,
+ "notas": "Robot: registro_robot.txt para diagnosticar descargas",
  "fecha": "2026-12-23"
 }

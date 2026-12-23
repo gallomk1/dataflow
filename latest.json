@@ -1,8 +1,8 @@
 {
- "version": "0.10.211",
- "archivo": "app-0.10.211.asar",
- "sha256": "430e8a35f34d86612e32ef3cf92a11442c4516fa2e2c331743191317ba7cfd88",
- "size": 19630956,
- "notas": "Descargas del robot en la carpeta del programa (descargas_robot)",
+ "version": "0.10.212",
+ "archivo": "app-0.10.212.asar",
+ "sha256": "e63c4fe0378ada080afcb68c8137182784844d459c6caf7553369519b13e220c",
+ "size": 19631047,
+ "notas": "Crea la carpeta descargas_robot junto al programa al iniciar",
  "fecha": "2026-12-23"
 }

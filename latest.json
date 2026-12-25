@@ -1,8 +1,8 @@
 {
- "version": "1.01",
- "archivo": "app-1.01.asar",
- "sha256": "680501c96b473852f98c39e06fb5598333a86b204b8c188fdd4e9e4a88c5b52d",
- "size": 19632260,
- "notas": "Nueva numeracion: 1.01, 1.02, 1.03...",
+ "version": "1.02",
+ "archivo": "app-1.02.asar",
+ "sha256": "b476452aa9cddff5d9013c8257ab6ce9f23db313aa99c896525156b79817b829",
+ "size": 19633725,
+ "notas": "Lote: seccion plegable (pagina V4.01)",
  "fecha": "2026-12-24"
 }

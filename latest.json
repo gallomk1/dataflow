@@ -1,8 +1,8 @@
 {
- "version": "0.10.213",
- "archivo": "app-0.10.213.asar",
- "sha256": "c4772545ae6a5ef99151de15915d183db11da27b044a1144de2303ad993f4c9f",
- "size": 19631237,
- "notas": "Corrige: Descargar Excel del dashboard no se descargaba",
- "fecha": "2026-12-23"
+ "version": "0.10.214",
+ "archivo": "app-0.10.214.asar",
+ "sha256": "ac218644ba57f674e9e4e96ba6e88c5beb47f56adeabc3013a911e79ea3e11bb",
+ "size": 19632264,
+ "notas": "Lote: un Excel de resultados por dia se guarda en todas las zonas (pagina V4.00)",
+ "fecha": "2026-12-24"
 }

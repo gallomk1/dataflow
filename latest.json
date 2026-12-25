@@ -1,8 +1,8 @@
 {
- "version": "0.10.214",
- "archivo": "app-0.10.214.asar",
- "sha256": "ac218644ba57f674e9e4e96ba6e88c5beb47f56adeabc3013a911e79ea3e11bb",
- "size": 19632264,
- "notas": "Lote: un Excel de resultados por dia se guarda en todas las zonas (pagina V4.00)",
+ "version": "1.01",
+ "archivo": "app-1.01.asar",
+ "sha256": "680501c96b473852f98c39e06fb5598333a86b204b8c188fdd4e9e4a88c5b52d",
+ "size": 19632260,
+ "notas": "Nueva numeracion: 1.01, 1.02, 1.03...",
  "fecha": "2026-12-24"
 }

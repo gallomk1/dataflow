@@ -1,8 +1,8 @@
 {
- "version": "1.04",
- "archivo": "app-1.04.asar",
- "sha256": "61bf5a642411d9e53b053c7a2310eb9f6ff8d0d5f266d1aef31e525b96e1891c",
- "size": 19636548,
- "notas": "Lote: arrastrados muestran visitas previas; corrige Cierre Jornada (pagina V4.02)",
+ "version": "1.05",
+ "archivo": "app-1.05.asar",
+ "sha256": "e7079b9a7a6a95692f3520b919b331450d275545b1be2475f28bda94d25ac355",
+ "size": 19638914,
+ "notas": "Ruteo: no busca clientes que ya no figuran disponibles en eOrder",
  "fecha": "2026-12-26"
 }

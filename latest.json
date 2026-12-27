@@ -1,8 +1,8 @@
 {
- "version": "1.03",
- "archivo": "app-1.03.asar",
- "sha256": "c8424267d4d3f3b5d94628a528dc832817f16f54d661be1ceca96f09a09faca1",
- "size": 19635002,
- "notas": "Arranque: si la ventana queda en blanco, recarga sola",
+ "version": "1.04",
+ "archivo": "app-1.04.asar",
+ "sha256": "61bf5a642411d9e53b053c7a2310eb9f6ff8d0d5f266d1aef31e525b96e1891c",
+ "size": 19636548,
+ "notas": "Lote: arrastrados muestran visitas previas; corrige Cierre Jornada (pagina V4.02)",
  "fecha": "2026-12-26"
 }

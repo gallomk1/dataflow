@@ -1,8 +1,8 @@
 {
- "version": "1.06",
- "archivo": "app-1.06.asar",
- "sha256": "9fc5292c7474a762db97381a2d64645f86c4e96b7f9deb7da2e81150d06f688b",
- "size": 19639667,
- "notas": "Ruteo: clientes disponibles segun columna Codigo Cliente - Nro de serie del Listado de Actividades",
+ "version": "1.07",
+ "archivo": "app-1.07.asar",
+ "sha256": "a806a3d1d0f5b0d353d59ee1bd7d7408d240cfa03844922c81f181a08eae2b03",
+ "size": 19641369,
+ "notas": "Ruteo: inspecciones sin ubicacion se ubican por codigo de ruta (menos saltos)",
  "fecha": "2026-12-26"
 }

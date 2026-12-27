@@ -1,8 +1,8 @@
 {
- "version": "1.07",
- "archivo": "app-1.07.asar",
- "sha256": "a806a3d1d0f5b0d353d59ee1bd7d7408d240cfa03844922c81f181a08eae2b03",
- "size": 19641369,
- "notas": "Ruteo: inspecciones sin ubicacion se ubican por codigo de ruta (menos saltos)",
+ "version": "1.08",
+ "archivo": "app-1.08.asar",
+ "sha256": "9dc757e5dea70ec4487616dd6a564c4b9b27df14bc6a60163d618ac9cc76cad9",
+ "size": 19643081,
+ "notas": "Ruteo: manda el listado de eOrder, no descarta por Resultados diarios",
  "fecha": "2026-12-26"
 }

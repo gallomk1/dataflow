@@ -1,8 +1,8 @@
 {
- "version": "1.15",
- "archivo": "app-1.15.asar",
- "sha256": "809e6c93c7da8d59702fca1a47f5a117fc609294861b6f2b7918477c3b083f7a",
- "size": 19645369,
- "notas": "Ruteo: usa las posiciones reales de eOrder (lee el listado con número de actividad y los puntos del mapa en cada armado).",
+ "version": "1.16",
+ "archivo": "app-1.16.asar",
+ "sha256": "5c0eadf4b154d839ef84201c87fd45200b9be18230bcd6e992b3c7192decb267",
+ "size": 19645702,
+ "notas": "Ruteo: arregla el cuelgue al armar (abre bien el panel de capas del mapa y, si algo falla, sigue sin trabarse).",
  "fecha": "2026-12-27"
 }

@@ -1,8 +1,8 @@
 {
- "version": "1.12",
- "archivo": "app-1.12.asar",
- "sha256": "23dca265b154fabd02c77a580dd8aa5ee1c3c3e68013994758dffb73f17d89d1",
- "size": 19644238,
- "notas": "Ruteo: lee el listado de eOrder completo (todas las paginas)",
+ "version": "1.13",
+ "archivo": "app-1.13.asar",
+ "sha256": "ec4fab5436325f51d62087236e6ec163c61d8c1e7dabb17e009021bf570cd7e6",
+ "size": 19644401,
+ "notas": "Ruteo: lee el listado de eOrder completo, comunes + afuera se suman por jefe",
  "fecha": "2026-12-27"
 }

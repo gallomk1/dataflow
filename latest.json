@@ -1,7 +1,7 @@
 {
  "version": "1.12",
  "archivo": "app-1.12.asar",
- "sha256": "1664918c6623c9a053b67d2f3b65203088740e0ae5348de2d63006513b4cbe99",
+ "sha256": "23dca265b154fabd02c77a580dd8aa5ee1c3c3e68013994758dffb73f17d89d1",
  "size": 19644238,
  "notas": "Ruteo: lee el listado de eOrder completo (todas las paginas)",
  "fecha": "2026-12-27"

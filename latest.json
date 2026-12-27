@@ -1,8 +1,8 @@
 {
- "version": "1.02",
- "archivo": "app-1.02.asar",
- "sha256": "b476452aa9cddff5d9013c8257ab6ce9f23db313aa99c896525156b79817b829",
- "size": 19633725,
- "notas": "Lote: seccion plegable (pagina V4.01)",
- "fecha": "2026-12-24"
+ "version": "1.03",
+ "archivo": "app-1.03.asar",
+ "sha256": "c8424267d4d3f3b5d94628a528dc832817f16f54d661be1ceca96f09a09faca1",
+ "size": 19635002,
+ "notas": "Arranque: si la ventana queda en blanco, recarga sola",
+ "fecha": "2026-12-26"
 }

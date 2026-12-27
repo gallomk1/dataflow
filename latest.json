@@ -1,8 +1,8 @@
 {
- "version": "1.08",
- "archivo": "app-1.08.asar",
- "sha256": "9dc757e5dea70ec4487616dd6a564c4b9b27df14bc6a60163d618ac9cc76cad9",
- "size": 19643081,
- "notas": "Ruteo: manda el listado de eOrder, no descarta por Resultados diarios",
- "fecha": "2026-12-26"
+ "version": "1.09",
+ "archivo": "app-1.09.asar",
+ "sha256": "be4ad156b6069665c8ae4673e821a1d594a444ca7006ff1681c64f0287a8aa12",
+ "size": 19643865,
+ "notas": "Ruteo: lee solo el listado de eOrder (sin abrir el mapa) y no se traba",
+ "fecha": "2026-12-27"
 }

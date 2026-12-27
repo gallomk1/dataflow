@@ -1,8 +1,8 @@
 {
- "version": "1.09",
- "archivo": "app-1.09.asar",
- "sha256": "be4ad156b6069665c8ae4673e821a1d594a444ca7006ff1681c64f0287a8aa12",
- "size": 19643865,
- "notas": "Ruteo: lee solo el listado de eOrder (sin abrir el mapa) y no se traba",
+ "version": "1.10",
+ "archivo": "app-1.10.asar",
+ "sha256": "e38bae423c09d8005574c02f2b62d1f6884b1e4756752364680de1b45fc417cf",
+ "size": 19644347,
+ "notas": "Ruteo: sin saltos largos cuando hay otra inspeccion mas cerca",
  "fecha": "2026-12-27"
 }

@@ -1,8 +1,8 @@
 {
- "version": "1.14",
- "archivo": "app-1.14.asar",
- "sha256": "8bb49be4c4808165fd642ac83b82bb9098f79e1082819963560d2fd5bdd110b1",
- "size": 19644707,
- "notas": "Ruteo: vuelve a leer el listado de eOrder si el guardado esta vacio; comunes y afuera se guardan aparte",
+ "version": "1.15",
+ "archivo": "app-1.15.asar",
+ "sha256": "809e6c93c7da8d59702fca1a47f5a117fc609294861b6f2b7918477c3b083f7a",
+ "size": 19645369,
+ "notas": "Ruteo: usa las posiciones reales de eOrder (lee el listado con número de actividad y los puntos del mapa en cada armado).",
  "fecha": "2026-12-27"
 }

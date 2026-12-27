@@ -1,8 +1,8 @@
 {
- "version": "1.17",
- "archivo": "app-1.17.asar",
- "sha256": "a9ceb627f996910f037918555229a56082f69b4fbbea3b58ed935201a6a6e9b7",
- "size": 19646008,
- "notas": "Ruteo: ya no usa bases de salida; en el mapa solo toca Niveles y tilda Actividades Programables con clic en el texto.",
+ "version": "1.18",
+ "archivo": "app-1.18.asar",
+ "sha256": "f6246df35e92a52a72684787e1a2f0d7c1f4144e0a8343899afb57cbe67de47e",
+ "size": 19647405,
+ "notas": "Ruteo: si faltan ubicar direcciones al armar, las ubica antes (ya no arma por codigo de ruta en zigzag).",
  "fecha": "2026-12-27"
 }

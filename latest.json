@@ -1,7 +1,7 @@
 {
  "version": "1.16",
  "archivo": "app-1.16.asar",
- "sha256": "5c0eadf4b154d839ef84201c87fd45200b9be18230bcd6e992b3c7192decb267",
+ "sha256": "f67aa892839d02934e1798826299911f8ba16dc85abc9b8234eee3d85f66e3bb",
  "size": 19645702,
  "notas": "Ruteo: arregla el cuelgue al armar (abre bien el panel de capas del mapa y, si algo falla, sigue sin trabarse).",
  "fecha": "2026-12-27"

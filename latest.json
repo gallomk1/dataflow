@@ -1,8 +1,8 @@
 {
- "version": "1.05",
- "archivo": "app-1.05.asar",
- "sha256": "e7079b9a7a6a95692f3520b919b331450d275545b1be2475f28bda94d25ac355",
- "size": 19638914,
- "notas": "Ruteo: no busca clientes que ya no figuran disponibles en eOrder",
+ "version": "1.06",
+ "archivo": "app-1.06.asar",
+ "sha256": "9fc5292c7474a762db97381a2d64645f86c4e96b7f9deb7da2e81150d06f688b",
+ "size": 19639667,
+ "notas": "Ruteo: clientes disponibles segun columna Codigo Cliente - Nro de serie del Listado de Actividades",
  "fecha": "2026-12-26"
 }

@@ -1,8 +1,8 @@
 {
- "version": "1.11",
- "archivo": "app-1.11.asar",
- "sha256": "b19d53a5e9a55c5407a47a8853d0fba385659b070a0bca20c6d953bbf3560f94",
- "size": 19644892,
- "notas": "Ruteo: lectura del listado de eOrder corregida; no descarta clientes disponibles",
+ "version": "1.12",
+ "archivo": "app-1.12.asar",
+ "sha256": "1664918c6623c9a053b67d2f3b65203088740e0ae5348de2d63006513b4cbe99",
+ "size": 19644238,
+ "notas": "Ruteo: lee el listado de eOrder completo (todas las paginas)",
  "fecha": "2026-12-27"
 }

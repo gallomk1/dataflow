@@ -1,8 +1,8 @@
 {
-  "version": "1.19",
-  "archivo": "app-1.19.asar",
-  "sha256": "e072a44a37c75f5df583738cd9543e40efc30f4988deffec54e372048c3b90f1",
-  "size": 19658077,
-  "notas": "Página V4.04: filtro Centro operativo, columnas por defecto en Verificación, K con total del lote (GP y RP)",
+  "version": "1.20",
+  "archivo": "app-1.20.asar",
+  "sha256": "a3155290f3ffe2fe979e2da97e5ffedc157cc6bd907018e31f1f8269d70f6138",
+  "size": 19660000,
+  "notas": "Página V4.05: Excel de Verificación con una hoja por jefe de cuadrilla",
   "fecha": "2026-12-28"
 }

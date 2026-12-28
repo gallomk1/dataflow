@@ -1,8 +1,8 @@
 {
- "version": "1.18",
- "archivo": "app-1.18.asar",
- "sha256": "f6246df35e92a52a72684787e1a2f0d7c1f4144e0a8343899afb57cbe67de47e",
- "size": 19647405,
- "notas": "Ruteo: si faltan ubicar direcciones al armar, las ubica antes (ya no arma por codigo de ruta en zigzag).",
- "fecha": "2026-12-27"
+  "version": "1.19",
+  "archivo": "app-1.19.asar",
+  "sha256": "e072a44a37c75f5df583738cd9543e40efc30f4988deffec54e372048c3b90f1",
+  "size": 19658077,
+  "notas": "Página V4.04: filtro Centro operativo, columnas por defecto en Verificación, K con total del lote (GP y RP)",
+  "fecha": "2026-12-28"
 }

@@ -1,8 +1,8 @@
 {
- "version": "1.22",
- "archivo": "app-1.22.asar",
- "sha256": "09a816a944af26bdd375f3bbd87c571f9c85b9ad6a126cee0d7d81f32832f981",
- "size": 21114128,
- "notas": "Nuevo robot Certificación (menú Robot): lee el PDF de cada inspección en verde del Plan Diario (Fecha Impresión, Inspección, Inspector, Observaciones, 13 SI/NO) y arma Excel. Se detiene y pregunta si falta algo. Solo Windows.",
- "fecha": "2026-12-28"
+ "version": "1.23",
+ "archivo": "app-1.23.asar",
+ "sha256": "e04ae6665add9690b9faa146fda364c6abb002c1c39df56c5e136bb8f814885d",
+ "size": 21114216,
+ "notas": "Página V4.07: Vehículos App muestra el proveedor de cada vehículo (y se puede buscar por proveedor).",
+ "fecha": "2026-12-29"
 }

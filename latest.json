@@ -1,8 +1,8 @@
 {
-  "version": "1.21",
-  "archivo": "app-1.21.asar",
-  "sha256": "9876e120ea31a29d4d8da2849565b8c50def026985220be3153b02eef0cbf5db",
-  "size": 19670477,
-  "notas": "Página V4.06: nueva sección Certificación (lectura de planillas de inspección PDF) en lugar de Lotes",
-  "fecha": "2026-12-28"
+ "version": "1.22",
+ "archivo": "app-1.22.asar",
+ "sha256": "09a816a944af26bdd375f3bbd87c571f9c85b9ad6a126cee0d7d81f32832f981",
+ "size": 21114128,
+ "notas": "Nuevo robot Certificación (menú Robot): lee el PDF de cada inspección en verde del Plan Diario (Fecha Impresión, Inspección, Inspector, Observaciones, 13 SI/NO) y arma Excel. Se detiene y pregunta si falta algo. Solo Windows.",
+ "fecha": "2026-12-28"
 }

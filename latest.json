@@ -1,8 +1,8 @@
 {
- "version": "1.35",
- "archivo": "app-1.35.asar",
- "sha256": "fbc6e07d0cc417260ac554cbcfbafe0e7f2fc26b3312d524ab867036338bc294",
- "size": 21132464,
- "notas": "Página V4.12: nuevo orden (Excel 2 → elegir jefes → ubicaciones → PDF Imprimir TdC al final). Ingreso a eOrder sin conflictos en el primer intento.",
+ "version": "1.36",
+ "archivo": "app-1.36.asar",
+ "sha256": "c80e869645a76bb0e6bdf851df48203636d4b9c90616951b30807d648f409427",
+ "size": 21135270,
+ "notas": "Al actualizar la base también se actualizan los Excel 1 y 3 (si la sesión venció, abre el ingreso y se cierra sola) y la ventana de actualización se cierra sola al terminar.",
  "fecha": "2026-12-30"
 }

@@ -1,8 +1,8 @@
 {
- "version": "1.27",
- "archivo": "app-1.27.asar",
- "sha256": "875fb3a894956919183ccc340ef226f73563c1b0f84d789622c8a43b56e486cf",
- "size": 21121346,
- "notas": "Ruteo: la sesión de la página online se toma del login (cabecera X-DF-Session) para leer los Excel 1 y 3.",
+ "version": "1.28",
+ "archivo": "app-1.28.asar",
+ "sha256": "4d587515abb29559f00ce2a3a9a8df9af17899bc8447127d276b49339e223dd1",
+ "size": 21122050,
+ "notas": "Bajar Reporte de Actividad / Reporte + Ubicaciones: ingresa solo a eOrder con la cuenta guardada (usuario, contraseña y compañía).",
  "fecha": "2026-12-29"
 }

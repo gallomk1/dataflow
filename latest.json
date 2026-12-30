@@ -1,8 +1,8 @@
 {
- "version": "1.28",
- "archivo": "app-1.28.asar",
- "sha256": "4d587515abb29559f00ce2a3a9a8df9af17899bc8447127d276b49339e223dd1",
- "size": 21122050,
- "notas": "Bajar Reporte de Actividad / Reporte + Ubicaciones: ingresa solo a eOrder con la cuenta guardada (usuario, contraseña y compañía).",
+ "version": "1.29",
+ "archivo": "app-1.29.asar",
+ "sha256": "cbbc665304d6c3578530abf8877236e2f96241aeca14671349f45ba01c4f2b81",
+ "size": 21122539,
+ "notas": "eOrder: avisa si falta la cuenta guardada en Robot → Cuentas; ingreso automático probado.",
  "fecha": "2026-12-29"
 }

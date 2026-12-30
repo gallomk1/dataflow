@@ -1,8 +1,8 @@
 {
- "version": "1.29",
- "archivo": "app-1.29.asar",
- "sha256": "cbbc665304d6c3578530abf8877236e2f96241aeca14671349f45ba01c4f2b81",
- "size": 21122539,
- "notas": "eOrder: avisa si falta la cuenta guardada en Robot → Cuentas; ingreso automático probado.",
+ "version": "1.30",
+ "archivo": "app-1.30.asar",
+ "sha256": "4fc6b69a3f2764086c9f58dc71fb90d64f30d7dd7da18ed2169588ab4af7d4b7",
+ "size": 21122619,
+ "notas": "eOrder: el ingreso automático ahora también funciona cuando el login está dentro de un frame.",
  "fecha": "2026-12-29"
 }

@@ -1,8 +1,8 @@
 {
- "version": "1.36",
- "archivo": "app-1.36.asar",
- "sha256": "c80e869645a76bb0e6bdf851df48203636d4b9c90616951b30807d648f409427",
- "size": 21135270,
- "notas": "Al actualizar la base también se actualizan los Excel 1 y 3 (si la sesión venció, abre el ingreso y se cierra sola) y la ventana de actualización se cierra sola al terminar.",
+ "version": "1.37",
+ "archivo": "app-1.37.asar",
+ "sha256": "bb8d2d9b40c769f81c04b1fe640d720843fcc5ef713c4c200c1930cde932acc6",
+ "size": 21135422,
+ "notas": "Pedidos pendientes: Calipso ahora elige Estado = Pendiente.",
  "fecha": "2026-12-30"
 }

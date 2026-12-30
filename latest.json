@@ -1,8 +1,8 @@
 {
- "version": "1.24",
- "archivo": "app-1.24.asar",
- "sha256": "5d3614598d1b31638f2f3ce0be59b74727d167c0383e0e707d8d63117a59dbd3",
- "size": 21116776,
- "notas": "Página V4.08: columnas Est (Con/Sin sumin) y Quiebre en Ruteo y Visitas, leídas del PDF Imprimir TdC.",
+ "version": "1.25",
+ "archivo": "app-1.25.asar",
+ "sha256": "651be493d7ee4d115244b274e18b3658d59406eb8f76bda2d0b9c1ee9b091adf",
+ "size": 21119042,
+ "notas": "Sincronizar ahora baja también los Excel 1 y 3 de Ruteo; si el servidor falla se usa la copia local y se muestra el motivo.",
  "fecha": "2026-12-29"
 }

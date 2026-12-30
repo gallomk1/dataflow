@@ -1,8 +1,8 @@
 {
- "version": "1.32",
- "archivo": "app-1.32.asar",
- "sha256": "996cf59084f7c519d858d5c9d5d04bdd288fd2e077e2b7c8c286b82fe9ce99cf",
- "size": 21126306,
- "notas": "Página V4.10: Reporte + Ubicaciones baja también el PDF de Imprimir TdC y lo carga en Automatización — Informe TdC (columnas Est y Quiebre).",
+ "version": "1.33",
+ "archivo": "app-1.33.asar",
+ "sha256": "683f32762f5b3ff7af6eace6ce5c3e3ad370a17d73c399f9e8473e7a70aa511b",
+ "size": 21127528,
+ "notas": "Imprimir TdC: espera que el menú quede quieto y verifica el botón antes de tocarlo (antes tocaba Mensajes).",
  "fecha": "2026-12-29"
 }

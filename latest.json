@@ -1,8 +1,8 @@
 {
- "version": "1.37",
- "archivo": "app-1.37.asar",
- "sha256": "bb8d2d9b40c769f81c04b1fe640d720843fcc5ef713c4c200c1930cde932acc6",
- "size": 21135422,
- "notas": "Pedidos pendientes: Calipso ahora elige Estado = Pendiente.",
+ "version": "1.38",
+ "archivo": "app-1.38.asar",
+ "sha256": "6f551cb1c0407bbcb3d345e89eedc7d115144bd2c493f1a9ae414cd0ca7bace8",
+ "size": 21137758,
+ "notas": "Lote — Visitas por cliente: columna Fecha Estado (amarillo desde 20 días, rojo desde 25). Página V4.13.",
  "fecha": "2026-12-30"
 }

@@ -1,8 +1,8 @@
 {
- "version": "1.34",
- "archivo": "app-1.34.asar",
- "sha256": "dab18152a2609990277ab5e998988669f893fec822bbd4d5b379aca4ba471108",
- "size": 21130859,
- "notas": "Página V4.11: Quiebre muestra Sí/No. Imprimir TdC: captura el PDF por descarga, ventana nueva o respuesta en la misma ventana, espera hasta 5 minutos.",
- "fecha": "2026-12-29"
+ "version": "1.35",
+ "archivo": "app-1.35.asar",
+ "sha256": "fbc6e07d0cc417260ac554cbcfbafe0e7f2fc26b3312d524ab867036338bc294",
+ "size": 21132464,
+ "notas": "Página V4.12: nuevo orden (Excel 2 → elegir jefes → ubicaciones → PDF Imprimir TdC al final). Ingreso a eOrder sin conflictos en el primer intento.",
+ "fecha": "2026-12-30"
 }

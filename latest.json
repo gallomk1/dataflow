@@ -1,8 +1,8 @@
 {
- "version": "1.23",
- "archivo": "app-1.23.asar",
- "sha256": "e04ae6665add9690b9faa146fda364c6abb002c1c39df56c5e136bb8f814885d",
- "size": 21114216,
- "notas": "Página V4.07: Vehículos App muestra el proveedor de cada vehículo (y se puede buscar por proveedor).",
+ "version": "1.24",
+ "archivo": "app-1.24.asar",
+ "sha256": "5d3614598d1b31638f2f3ce0be59b74727d167c0383e0e707d8d63117a59dbd3",
+ "size": 21116776,
+ "notas": "Página V4.08: columnas Est (Con/Sin sumin) y Quiebre en Ruteo y Visitas, leídas del PDF Imprimir TdC.",
  "fecha": "2026-12-29"
 }

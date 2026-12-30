@@ -1,8 +1,8 @@
 {
- "version": "1.31",
- "archivo": "app-1.31.asar",
- "sha256": "6bfedde2a023ee8e1b9f45b6ef8fb3ae94d7acd61e53aa69bc01c82d6ae9c5dc",
- "size": 21122970,
- "notas": "Página V4.09: Reporte + Ubicaciones espera a que termine de leerse el reporte antes de mostrar la lista de cuadrillas.",
+ "version": "1.32",
+ "archivo": "app-1.32.asar",
+ "sha256": "996cf59084f7c519d858d5c9d5d04bdd288fd2e077e2b7c8c286b82fe9ce99cf",
+ "size": 21126306,
+ "notas": "Página V4.10: Reporte + Ubicaciones baja también el PDF de Imprimir TdC y lo carga en Automatización — Informe TdC (columnas Est y Quiebre).",
  "fecha": "2026-12-29"
 }

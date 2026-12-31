@@ -1,8 +1,8 @@
 {
- "version": "1.40",
- "archivo": "app-1.40.asar",
- "sha256": "2eb9928b839e26de8c85f2546f1d614eed24bb5bcbd3e9ac4247a8fe4b1e45c8",
- "size": 21138758,
- "notas": "Reporte + Ubicaciones: el PDF de Imprimir TdC vuelve a bajarse justo después del reporte (como cuando funcionaba). Página V4.14.",
+ "version": "1.41",
+ "archivo": "app-1.41.asar",
+ "sha256": "20bc6028977b186824acc1d8a167db0f9012e46ebde78654819af3bb4f094149",
+ "size": 21139740,
+ "notas": "PDF Imprimir TdC: clic directo sobre el botón (no por posición, el menú de eOrder se desplaza) y vuelve al Plan Diario si cae en Mensajes.",
  "fecha": "2026-12-30"
 }

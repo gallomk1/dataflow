@@ -1,8 +1,8 @@
 {
- "version": "1.38",
- "archivo": "app-1.38.asar",
- "sha256": "6f551cb1c0407bbcb3d345e89eedc7d115144bd2c493f1a9ae414cd0ca7bace8",
- "size": 21137758,
- "notas": "Lote — Visitas por cliente: columna Fecha Estado (amarillo desde 20 días, rojo desde 25). Página V4.13.",
+ "version": "1.39",
+ "archivo": "app-1.39.asar",
+ "sha256": "b5d71acfa077d86d68d37122ab3d17884ea8f1b69c242216cf56e84f8f716ecc",
+ "size": 21138599,
+ "notas": "PDF Imprimir TdC: espera a que cargue el plan y repite el clic si eOrder lo ignora; deja cada paso en el registro.",
  "fecha": "2026-12-30"
 }

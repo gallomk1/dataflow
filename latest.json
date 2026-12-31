@@ -1,8 +1,8 @@
 {
- "version": "1.41",
- "archivo": "app-1.41.asar",
- "sha256": "20bc6028977b186824acc1d8a167db0f9012e46ebde78654819af3bb4f094149",
- "size": 21139740,
- "notas": "PDF Imprimir TdC: clic directo sobre el botón (no por posición, el menú de eOrder se desplaza) y vuelve al Plan Diario si cae en Mensajes.",
+ "version": "1.42",
+ "archivo": "app-1.42.asar",
+ "sha256": "b747fe37be5c63a96c99f0f931c3f7a1fda128242d8892c27e4065441b300fac",
+ "size": 21140059,
+ "notas": "PDF Imprimir TdC: un solo clic directo y espera hasta 5 min (eOrder tarda 1-2 min); sin clic real que movía el menú. Ventana de eOrder con zoom reducido.",
  "fecha": "2026-12-30"
 }

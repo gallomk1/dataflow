@@ -1,8 +1,8 @@
 {
- "version": "1.44",
- "archivo": "app-1.44.asar",
- "sha256": "5d6a22519c458d7b0c34a61bdcb9229ca1af0fe24f985617f01f6a7db2a93194",
- "size": 21140210,
- "notas": "Reporte + Ubicaciones: la ventana de eOrder ya no navega al PDF (queda en el Plan Diario para el paso 2) y el registro anota si reutiliza la ventana.",
- "fecha": "2026-12-30"
+  "version": "1.45",
+  "archivo": "app-1.45.asar",
+  "sha256": "b0212ba51b41271f5180f1be81edbf5046efafeac9cca87dd8fbde470df6d4ab",
+  "size": 21141090,
+  "notas": "Paso de la fecha en eOrder: si eOrder pisa la fecha o avisa error, la vuelve a poner sola (hasta 4 intentos).",
+  "fecha": "2026-12-31"
 }

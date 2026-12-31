@@ -1,8 +1,8 @@
 {
- "version": "1.43",
- "archivo": "app-1.43.asar",
- "sha256": "e7a1624706b150e1b1995141e6935f0d4968487178237faa6e5892dac6451553",
- "size": 21139674,
- "notas": "Se quita el zoom reducido de la ventana de eOrder (trababa el armado del Plan Diario). PDF Imprimir TdC: un clic directo y espera.",
+ "version": "1.44",
+ "archivo": "app-1.44.asar",
+ "sha256": "5d6a22519c458d7b0c34a61bdcb9229ca1af0fe24f985617f01f6a7db2a93194",
+ "size": 21140210,
+ "notas": "Reporte + Ubicaciones: la ventana de eOrder ya no navega al PDF (queda en el Plan Diario para el paso 2) y el registro anota si reutiliza la ventana.",
  "fecha": "2026-12-30"
 }

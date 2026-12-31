@@ -1,8 +1,8 @@
 {
- "version": "1.39",
- "archivo": "app-1.39.asar",
- "sha256": "b5d71acfa077d86d68d37122ab3d17884ea8f1b69c242216cf56e84f8f716ecc",
- "size": 21138599,
- "notas": "PDF Imprimir TdC: espera a que cargue el plan y repite el clic si eOrder lo ignora; deja cada paso en el registro.",
+ "version": "1.40",
+ "archivo": "app-1.40.asar",
+ "sha256": "2eb9928b839e26de8c85f2546f1d614eed24bb5bcbd3e9ac4247a8fe4b1e45c8",
+ "size": 21138758,
+ "notas": "Reporte + Ubicaciones: el PDF de Imprimir TdC vuelve a bajarse justo después del reporte (como cuando funcionaba). Página V4.14.",
  "fecha": "2026-12-30"
 }

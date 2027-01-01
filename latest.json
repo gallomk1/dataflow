@@ -1,8 +1,8 @@
 {
-  "version": "1.49",
-  "archivo": "app-1.49.asar",
-  "sha256": "1b8e0c1a1116f9a7f491ef9f83f8c4f12487eccd3f5420c6f9d342e03367a5bf",
-  "size": 21143985,
-  "notas": "GP - EMA T2T3: no baja el PDF de Imprimir TdC y no muestra Est ni Quiebre (página V4.15).",
+  "version": "1.50",
+  "archivo": "app-1.50.asar",
+  "sha256": "898fe899d9457a15ac19cca5437f9ff284fe6502a4e338990279a91ed7ed8c27",
+  "size": 21144610,
+  "notas": "Lote — Visitas por cliente: zonas nuevas Quilmes y T2 (página V4.16; requiere el lotes.php nuevo en el hosting).",
   "fecha": "2027-01-01"
 }

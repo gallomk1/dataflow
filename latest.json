@@ -1,8 +1,8 @@
 {
-  "version": "1.46",
-  "archivo": "app-1.46.asar",
-  "sha256": "b1bdb69f51b55d6544d2f7056edd18a591460a0320b877b2e25dd31d3b431a86",
-  "size": 21141690,
-  "notas": "Las imágenes (Descargar imágenes) se guardan solas en Descargas, sin ventana «Guardar como».",
+  "version": "1.47",
+  "archivo": "app-1.47.asar",
+  "sha256": "57c763715901c0e75c67ceca3bc22c7336fcaddbdb6cdd32ad0678e106a201a4",
+  "size": 21142223,
+  "notas": "Imprimir TdC: si eOrder ignora el clic (pasa en GP - EMA_RP), lo vuelve a tocar a los 25 y 50 s hasta que llegue el PDF.",
   "fecha": "2027-01-01"
 }

@@ -1,8 +1,8 @@
 {
-  "version": "1.45",
-  "archivo": "app-1.45.asar",
-  "sha256": "b0212ba51b41271f5180f1be81edbf5046efafeac9cca87dd8fbde470df6d4ab",
-  "size": 21141090,
-  "notas": "Paso de la fecha en eOrder: si eOrder pisa la fecha o avisa error, la vuelve a poner sola (hasta 4 intentos).",
-  "fecha": "2026-12-31"
+  "version": "1.46",
+  "archivo": "app-1.46.asar",
+  "sha256": "b1bdb69f51b55d6544d2f7056edd18a591460a0320b877b2e25dd31d3b431a86",
+  "size": 21141690,
+  "notas": "Las imágenes (Descargar imágenes) se guardan solas en Descargas, sin ventana «Guardar como».",
+  "fecha": "2027-01-01"
 }

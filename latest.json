@@ -1,8 +1,8 @@
 {
-  "version": "1.47",
-  "archivo": "app-1.47.asar",
-  "sha256": "57c763715901c0e75c67ceca3bc22c7336fcaddbdb6cdd32ad0678e106a201a4",
-  "size": 21142223,
-  "notas": "Imprimir TdC: si eOrder ignora el clic (pasa en GP - EMA_RP), lo vuelve a tocar a los 25 y 50 s hasta que llegue el PDF.",
+  "version": "1.48",
+  "archivo": "app-1.48.asar",
+  "sha256": "27abd1816a57d8f2573797eac29e7e64b85d07b31d8ba5a63e643e977dc9db39",
+  "size": 21143270,
+  "notas": "La ventana de eOrder queda detrás del dashboard (secundaria). Nueva opción en el menú Robot: hacer los reportes de eOrder en segundo plano, sin abrir la ventana.",
   "fecha": "2027-01-01"
 }

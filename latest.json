@@ -1,8 +1,8 @@
 {
-  "version": "1.51",
-  "archivo": "app-1.51.asar",
-  "sha256": "ca980955c24977b776e7b0ce096bc7cdf1efda605aa1f5813f5b4e5b1eb9f510",
-  "size": 21146193,
-  "notas": "Lote Quilmes y T2: la dirección se toma de la hoja TdC, columna Texto Dirección (página V4.17).",
+  "version": "1.52",
+  "archivo": "app-1.52.asar",
+  "sha256": "95a7571bec550de32baa21b3854372a4354a6ae4a3f5d137d1383f4bad53af48",
+  "size": 21148073,
+  "notas": "Lote Quilmes y T2: Nombre, Nro Insp. y Dirección desde la hoja TdC, Fecha Estado desde la hoja Líneas TdC (página V4.18).",
   "fecha": "2027-01-01"
 }

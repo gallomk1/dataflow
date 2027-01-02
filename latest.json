@@ -1,8 +1,8 @@
 {
-  "version": "1.57",
-  "archivo": "app-1.57.asar",
-  "sha256": "24f3b95e298544fe920cfcc96e7d1808caca972c9b2b812ecdc2cac7e7191ff8",
-  "size": 21157931,
-  "notas": "Flota → Exactian, Reporte diario: ahora lee la lista de documentos de Exactian (como Aptitud documental), después mira en Flota solo los que faltan; si no están en Flota los marca Vencido. Más confiable la apertura de Por documento.",
+  "version": "1.58",
+  "archivo": "app-1.58.asar",
+  "sha256": "2a0087a7d7cd06e8044d6520666e3e49ae326453c2accbae9012c5d026354071",
+  "size": 21173990,
+  "notas": "Flota → Exactian: 3 opciones (estado de Exactian / estado de Flota / ambas y subir los documentos vigentes). Flota se consulta por su API (rápido).",
   "fecha": "2027-01-02"
 }

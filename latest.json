@@ -1,8 +1,8 @@
 {
-  "version": "1.55",
-  "archivo": "app-1.55.asar",
-  "sha256": "feee125ad41fcd4389cdd3f56379b3dfb2c3d151a0d69d54a3d9c823146531da",
-  "size": 21153857,
-  "notas": "Flota → Exactian: verifica que quede elegida la patente correcta, espera a que la lista de documentos termine de cargar, más intentos para abrir Presentar documento y ahorra ~10 s por patente.",
-  "fecha": "2027-01-01"
+  "version": "1.57",
+  "archivo": "app-1.57.asar",
+  "sha256": "24f3b95e298544fe920cfcc96e7d1808caca972c9b2b812ecdc2cac7e7191ff8",
+  "size": 21157931,
+  "notas": "Flota → Exactian, Reporte diario: ahora lee la lista de documentos de Exactian (como Aptitud documental), después mira en Flota solo los que faltan; si no están en Flota los marca Vencido. Más confiable la apertura de Por documento.",
+  "fecha": "2027-01-02"
 }

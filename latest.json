@@ -1,8 +1,8 @@
 {
-  "version": "1.53",
-  "archivo": "app-1.53.asar",
-  "sha256": "0f2665ca1d6ce09b45c3c8abf9bf8831f129fe99795db073e1c141285a24a7d1",
-  "size": 21148927,
-  "notas": "Lote: Quilmes y T2 usan los mismos Resultados diarios que Gral Paz (página V4.19).",
+  "version": "1.54",
+  "archivo": "app-1.54.asar",
+  "sha256": "f4e00f2b5e1b211620f469b2071b9e733810c86fbb366e00967f20ba685940cf",
+  "size": 21150405,
+  "notas": "Lote — Visitas por cliente: tabla de a 30 clientes con botón «Más» y solo los últimos 3 resultados por cliente (página V4.20).",
   "fecha": "2027-01-01"
 }

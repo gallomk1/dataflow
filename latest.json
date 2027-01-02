@@ -1,8 +1,8 @@
 {
-  "version": "1.54",
-  "archivo": "app-1.54.asar",
-  "sha256": "f4e00f2b5e1b211620f469b2071b9e733810c86fbb366e00967f20ba685940cf",
-  "size": 21150405,
-  "notas": "Lote — Visitas por cliente: tabla de a 30 clientes con botón «Más» y solo los últimos 3 resultados por cliente (página V4.20).",
+  "version": "1.55",
+  "archivo": "app-1.55.asar",
+  "sha256": "feee125ad41fcd4389cdd3f56379b3dfb2c3d151a0d69d54a3d9c823146531da",
+  "size": 21153857,
+  "notas": "Flota → Exactian: verifica que quede elegida la patente correcta, espera a que la lista de documentos termine de cargar, más intentos para abrir Presentar documento y ahorra ~10 s por patente.",
   "fecha": "2027-01-01"
 }

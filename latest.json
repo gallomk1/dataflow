@@ -1,8 +1,8 @@
 {
-  "version": "1.52",
-  "archivo": "app-1.52.asar",
-  "sha256": "95a7571bec550de32baa21b3854372a4354a6ae4a3f5d137d1383f4bad53af48",
-  "size": 21148073,
-  "notas": "Lote Quilmes y T2: Nombre, Nro Insp. y Dirección desde la hoja TdC, Fecha Estado desde la hoja Líneas TdC (página V4.18).",
+  "version": "1.53",
+  "archivo": "app-1.53.asar",
+  "sha256": "0f2665ca1d6ce09b45c3c8abf9bf8831f129fe99795db073e1c141285a24a7d1",
+  "size": 21148927,
+  "notas": "Lote: Quilmes y T2 usan los mismos Resultados diarios que Gral Paz (página V4.19).",
   "fecha": "2027-01-01"
 }
